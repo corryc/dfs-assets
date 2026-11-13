@@ -63,6 +63,12 @@ https://www.digitalfinancesolutions.com.au/*  https://digitalfinancesolutions.co
 # ========== CATCH-ALL: All future blogs ==========
 /posts/blog/live/:slug                                           /:slug                                           200
 
+# ========== RETIRED SUBURB PAGES (2026-11-13): unsourced market figures, near-duplicate copy, never indexed ==========
+/mortgage-broker-doncaster                                       /                                                301!
+/mortgage-broker-doncaster.html                                  /                                                301!
+/mortgage-broker-forest-hill                                     /                                                301!
+/mortgage-broker-forest-hill.html                                /                                                301!
+
 # ========== BLOCK: Internal component files ====================================
 # The "!" forces the rule even though the file exists. Without it Netlify served these pages.
 # (The nav and footer loaders fetch these from corryc.github.io, not from this domain, so blocking here is safe.)
