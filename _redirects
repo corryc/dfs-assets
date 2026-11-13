@@ -23,6 +23,33 @@ https://www.digitalfinancesolutions.com.au/*  https://digitalfinancesolutions.co
 /blog/mortgage-broker-vs-bank-ringwood                            /mortgage-broker-vs-bank-ringwood                301!
 /blog/refinancing-melbourne-switching-lenders                    /refinance                                       301!
 
+/blog/mortgage-broker-bayswater-local-guide                      /mortgage-broker-bayswater                       301!
+/blog/melbourne-mortgage-broker-vs-bank                          /mortgage-broker-vs-bank-ringwood                301!
+/blog/how-to-pay-off-your-home-loan-in-10-years-pay-off-mortgage-faster  /signs-paying-too-much-mortgage          301!
+/blog/choose-mortgage-broker-first-home                          /mortgage-broker-first-home-buyer-tips           301!
+/blog/refinance-home-loan-australia                              /refinance                                       301!
+/blog/pre-approval-success-story                                 /pre-approval-worth-the-hassle                   301!
+/blog/anticipated-interest-rate-cuts-implications-for-australian-borrowers-and-the-property-market  /blog         301!
+/blog/rentvesting-a-smart-strategy-for-building-wealth-and-lifestyle  /blog                                       301!
+# Any other old /blog/<slug> URL: same slug at root (added 2026-11-13). Must stay BELOW the specific /blog/ rules.
+/blog/:slug                                                      /:slug                                           301
+
+# ========== DEAD URLS STILL SHOWING IN GOOGLE (added 2026-11-13) ==========
+/home-loan-health-check                                          /what-happens-home-loan-health-check             301!
+/can-doctors-get-home-loan-no-lmi                                /no-lmi-home-loan-doctors-melbourne              301!
+/posts/landing-pages/live/home-loan-health-check                 /what-happens-home-loan-health-check             301!
+/posts/landing-pages/live/:slug                                  /:slug                                           301
+
+# ========== DATED DUPLICATE COPIES: send to the real page (added 2026-11-13) ==========
+/posts/landing-pages/2026-06-26-first-home-buyer-guarantee-melbourne      /first-home-buyer-guarantee-melbourne      301!
+/posts/landing-pages/2026-06-27-2026-budget-trust-cgt-changes             /2026-budget-trust-cgt-changes             301!
+/posts/landing-pages/2026-06-27-mortgage-broker-ringwood                  /mortgage-broker-ringwood                  301!
+/posts/landing-pages/2026-06-27-mortgage-broker-vs-bank-ringwood          /mortgage-broker-vs-bank-ringwood          301!
+/posts/landing-pages/2026-06-27-mortgage-broker-wantirna                  /mortgage-broker-wantirna                  301!
+/posts/landing-pages/2026-06-27-no-lmi-home-loan-doctors-melbourne        /no-lmi-home-loan-doctors-melbourne        301!
+/posts/landing-pages/2026-06-27-self-employed-home-loan-eastern-suburbs   /self-employed-home-loan-eastern-suburbs   301!
+/posts/landing-pages/2026-06-27-self-employed-under-2-years-home-loan     /self-employed-under-2-years-home-loan     301!
+
 # ========== LEGACY /posts/landing-pages/ URL - stale duplicate, still indexed (found 2026-07-19) ==========
 
 /posts/landing-pages/live/first-home-buyer-guarantee-melbourne   /first-home-buyer-guarantee-melbourne   301!
@@ -37,10 +64,24 @@ https://www.digitalfinancesolutions.com.au/*  https://digitalfinancesolutions.co
 /posts/blog/live/:slug                                           /:slug                                           200
 
 # ========== BLOCK: Internal component files ====================================
-/dfs-nav.html                                                    /404.html                                        404
-/dfs-homepage.html                                               /404.html                                        404
+# The "!" forces the rule even though the file exists. Without it Netlify served these pages.
+# (The nav and footer loaders fetch these from corryc.github.io, not from this domain, so blocking here is safe.)
+/dfs-homepage                                                    /                                                301!
+/dfs-homepage.html                                               /                                                301!
+/dfs-nav                                                         /404.html                                        404!
+/dfs-nav.html                                                    /404.html                                        404!
+/dfs-footer                                                      /404.html                                        404!
+/dfs-footer.html                                                 /404.html                                        404!
 
-# ========== BLOCK: Archive content ============================================
-/posts/blog/archive/                                             /404.html                                        404
-/posts/landing-pages/archive/                                    /404.html                                        404
-/posts/landing-pages/2026-                                       /404.html                                        404
+# ========== BLOCK: Archive content and internal working files ==================
+/posts/blog/archive/*                                            /404.html                                        404!
+/posts/landing-pages/archive/*                                   /404.html                                        404!
+/WORKLOG.md                                                      /404.html                                        404!
+/BLOG-CREATION-PROCESS.md                                        /404.html                                        404!
+/COMPACT-KEYWORDS.md                                             /404.html                                        404!
+/SYNC_WORKFLOW.md                                                /404.html                                        404!
+/README.md                                                       /404.html                                        404!
+/frontend-design-skill.md                                        /404.html                                        404!
+/data/*                                                          /404.html                                        404!
+/scripts/*                                                       /404.html                                        404!
+/templates/*                                                     /404.html                                        404!

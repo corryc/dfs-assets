@@ -18,6 +18,28 @@
  */
 
 (function() {
+  // Google Analytics 4 (added 2026-11-13).
+  // To switch tracking on for every page: paste the Measurement ID (looks like G-XXXXXXXXXX)
+  // between the quotes below. Empty quotes = tracking off.
+  var GA_ID = '';
+  if (GA_ID) {
+    var ga = document.createElement('script');
+    ga.async = true;
+    ga.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(ga);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function() { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', GA_ID);
+    // A form enquiry = landing on the thank-you page. Mark "generate_lead" as a key event in GA4.
+    if (location.pathname.indexOf('/thank-you') === 0) window.gtag('event', 'generate_lead');
+    // Phone and WhatsApp taps, including links the nav and footer add later.
+    document.addEventListener('click', function(e) {
+      var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href*="wa.me"]');
+      if (a) window.gtag('event', a.href.indexOf('tel:') === 0 ? 'phone_click' : 'whatsapp_click');
+    });
+  }
+
   // Favicon injection (added 2026-07-21) - runs immediately, doesn't wait on nav fetch
   if (!document.querySelector('link[rel="icon"]')) {
     var iconLink = document.createElement('link');
