@@ -1,0 +1,99 @@
+{
+  "slug": "mortgage-repayment-calculator",
+  "title": "Mortgage Repayment Calculator Australia | DFS",
+  "meta": "Estimate home loan repayments by loan amount, rate and term. Compare weekly, fortnightly and monthly repayments and see a rate rise check. Free to use.",
+  "headline": "Mortgage Repayment Calculator",
+  "category": "Home Loan Calculator",
+  "h1": "Mortgage <span class=\"accent\">Repayment</span> Calculator",
+  "sub": "Estimate your home loan repayments and see how a rate rise could change them. Enter your own figures below.",
+  "keywords": [
+    "mortgage repayment calculator",
+    "home loan repayment calculator",
+    "mortgage calculator australia",
+    "repayment calculator"
+  ],
+  "breadcrumb_name": "Mortgage Repayment Calculator",
+  "intro": "Enter a loan amount, interest rate and term to see an estimated repayment. The calculator also shows what the repayment could look like if rates rise by 1, 2 or 3 percentage points.",
+  "calculator": {
+    "id": "repayment",
+    "preset": {
+      "amount": 750000
+    }
+  },
+  "sections": [
+    {
+      "h2": "How the repayment is worked out",
+      "paras": [
+        "For a principal and interest loan, each repayment covers the interest charged for the period and pays down part of the balance. Early repayments are mostly interest. Over time more of each repayment goes to principal.",
+        "For an interest only loan, the repayment covers interest only, so the balance does not fall during that period. The result is an estimate based on the figures you enter. Lenders calculate interest and repayments in slightly different ways, and fees, rate changes and loan features can change the outcome. Use it to compare options, then check the detail with your lender or a broker."
+      ],
+      "callout": [
+        "Check your own rate.",
+        "The rate in the calculator is an example. Use the rate from your loan offer or current statement to get a closer estimate."
+      ]
+    },
+    {
+      "h2": "Weekly, fortnightly or monthly",
+      "paras": [
+        "The calculator lets you compare repayment frequencies. Lenders handle shorter frequencies in different ways. Some work out the repayment from the monthly amount, others recalculate interest per period. If you want to pay more often, ask your lender how it applies the repayments."
+      ]
+    },
+    {
+      "h2": "Using the rate rise check",
+      "paras": [
+        "The rate rise table shows the repayment if your rate were 1, 2 or 3 percentage points higher from the start, with the same loan amount and term. It is a simple way to see how much room a household budget could need. It is not a prediction of where rates may go."
+      ],
+      "tip": "Looking at a different loan size? Change the amount above. There is a version already set to $1,000,000 on the <a href=\"/mortgage-repayments-on-1-million\">repayments on a 1 million mortgage</a> page."
+    }
+  ],
+  "link": {
+    "heading": "Want to compare loan options for your situation?",
+    "text": "A broker may be able to compare lenders and loan features against your goals. A short call is a good place to start.",
+    "href": "/contact-us",
+    "label": "Talk to a broker"
+  },
+  "faqs": [
+    {
+      "q": "How accurate is a mortgage repayment calculator?",
+      "a": [
+        "It gives an estimate based on the loan amount, rate and term you enter. Your actual repayment may differ because lenders have their own methods, fees and loan features. Your loan contract or lender is the source for the exact figure."
+      ]
+    },
+    {
+      "q": "Does the calculator include fees?",
+      "a": [
+        "No. It covers interest and principal only. Application fees, annual package fees, valuation costs and similar charges are not included."
+      ]
+    },
+    {
+      "q": "What happens to my repayment if my interest rate changes?",
+      "a": [
+        "On a variable rate loan, the lender may recalculate your repayment when the rate changes. The rate rise check above shows a rough picture. Fixed rate loans keep the same rate for the fixed period, then revert to the lender's rate unless you arrange something else."
+      ]
+    },
+    {
+      "q": "Should I choose principal and interest or interest only?",
+      "a": [
+        "It depends on your goals and circumstances. Principal and interest reduces the balance as you go. Interest only lowers repayments for a set period, though the balance does not fall in that time. A broker can talk through which suits your situation."
+      ]
+    }
+  ],
+  "sidebar": {
+    "cta": "Tell us about your loan and we may be able to compare lenders and features for you.",
+    "facts": [
+      "Estimates only, not a quote",
+      "Weekly, fortnightly and monthly options",
+      "Rate rise check built in",
+      "Nothing you enter is saved or sent unless you submit the form"
+    ]
+  },
+  "closing_h2": "Talk to a Broker About Your Home Loan",
+  "wa_topic": "a home loan repayment",
+  "published_label": "December 2026",
+  "published_iso": "2026-12-12",
+  "read_time": "3 min read",
+  "location": "Australia",
+  "page_type": "calculator",
+  "article_section": "Calculators",
+  "breadcrumb_mid": []
+}

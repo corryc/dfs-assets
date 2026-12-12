@@ -1,0 +1,60 @@
+Fetched metrics for 58 keywords. Columns: volume = monthly searches, trend = search volume for the last 3 months, oldest → newest, KD = keyword difficulty (0-100), CPC in USD, competition = paid competition (0-1); "—" = unavailable. 2 requested keywords returned no search volume, usually because it is too low to measure; research_keywords on a broader seed finds measurable variants.
+keyword | volume | trend | KD | CPC | competition | intent
+mortgage repayment calculator | 110000 | — | 9 | 1.07 | 0.58 | informational
+mortgage calculator | 90500 | — | 22 | 1.50 | 0.60 | informational
+home loan calculator | 60500 | — | 13 | 2.32 | 0.63 | informational
+home loan repayment calculator | 60500 | — | 16 | 1.35 | 0.47 | informational
+loan repayment calculator | 49500 | — | 26 | 1.63 | 0.61 | informational
+repayment calculator | 40500 | — | 11 | 0.69 | 0.56 | informational
+mortgage calculator australia | 8100 | — | 16 | 2 | 0.70 | informational
+mortgage repayment calculator australia | 6600 | — | 22 | 1.58 | 0.54 | informational
+mortgage repayments calculator australia | 6600 | — | 25 | 1.58 | 0.54 | informational
+amortization calculator | 5400 | — | 33 | 3.41 | 0.03 | informational
+home loan calculator australia | 5400 | — | 11 | 3.06 | 0.74 | informational
+offset calculator | 3600 | — | 0 | 0.55 | 0.14 | informational
+rental yield calculator | 3600 | — | 0 | 3.10 | 0.10 | informational
+extra home loan repayments calculator | 2400 | — | 4 | 1.06 | 0.42 | informational
+home loan refinance calculator | 2400 | — | 0 | 9.22 | 0.53 | informational
+mortgage calculator extra repayments | 2400 | — | 4 | 1.32 | 0.32 | informational
+mortgage calculator with offset | 2400 | — | 4 | 1.03 | 0.24 | informational
+mortgage extra repayment calculator | 2400 | — | 0 | 1.32 | 0.32 | informational
+mortgage offset calculator | 2400 | — | 4 | 1.03 | 0.24 | informational
+mortgage refinance calculator | 2400 | — | 0 | 9.22 | 0.53 | informational
+offset account calculator | 2400 | — | 0 | 2.07 | 0.16 | informational
+property investment calculator | 1900 | — | 9 | 3.74 | 0.39 | informational
+refinance calculator | 1900 | — | 3 | 6.46 | 0.72 | informational
+extra repayments calculator | 1600 | — | 2 | 1.07 | 0.26 | informational
+interest only repayment calculator | 1300 | — | 22 | 1.56 | 0.49 | informational
+mortgage amortisation calculator | 1000 | — | 38 | 2.04 | 0.03 | informational
+mortgage payoff calculator | 1000 | — | 22 | 1.27 | 0.31 | informational
+home loan offset calculator | 880 | — | 0 | 1.23 | 0.38 | informational
+interest only calculator | 880 | — | 4 | 1.66 | 0.39 | informational
+interest only loan calculator | 880 | — | 32 | 1.66 | 0.39 | informational
+principal and interest calculator | 880 | — | 26 | 1.44 | 0.44 | informational
+deposit calculator | 720 | — | 1 | 3.03 | 0.60 | informational
+extra mortgage repayments calculator | 720 | — | 3 | 1.24 | 0.24 | informational
+interest only mortgage calculator | 720 | — | 12 | 2.21 | 0.29 | informational
+repayments on 1 million mortgage | 720 | — | 22 | 1.75 | 0.41 | informational
+pay off mortgage faster calculator | 590 | — | 32 | 2.08 | 0.26 | informational
+savings goal calculator | 590 | — | 12 | 6.25 | 0.08 | informational
+mortgage repayments on 1 million | 480 | — | 22 | 1.95 | 0.42 | informational
+how long to pay off mortgage | 390 | — | 5 | 3.06 | 0.10 | informational
+home deposit calculator | 260 | — | 10 | 3.61 | 0.69 | informational
+mortgage interest rate calculator | 210 | — | 9 | 1.38 | 0.45 | informational
+offset account vs redraw | 210 | — | 0 | 0.07 | 0.09 | informational
+weekly mortgage repayment calculator | 140 | — | 18 | 1.65 | 0.46 | informational
+interest rate rise calculator | 110 | — | 12 | 0.63 | 0.04 | informational
+loan term calculator | 110 | — | 30 | 1.37 | 0.36 | informational
+1 million mortgage repayments | 90 | — | 23 | 1.83 | 0.43 | informational
+interest rate change calculator | 90 | — | 16 | 1.47 | 0.15 | informational
+fortnightly mortgage repayment calculator | 70 | — | 17 | 0.95 | 0.40 | informational
+split loan calculator | 70 | — | 0 | 2.22 | 0.46 | informational
+interest only vs principal and interest calculator | 50 | — | 15 | 1.27 | 0.23 | informational
+fixed vs variable calculator | 10 | — | 44 | — | — | informational
+house deposit savings calculator | 10 | — | 34 | — | 0.31 | informational
+how long to save for a house deposit | 10 | — | — | — | 0.14 | informational
+mortgage rate rise calculator | 10 | — | 22 | — | 0.14 | informational
+mortgage stress test calculator | 10 | — | — | 5.57 | 0.60 | informational
+refinance break even calculator | 10 | — | — | — | — | commercial
+refinance savings calculator | 10 | — | — | 2.38 | 0.58 | commercial
+should i refinance calculator | 10 | — | — | — | 0.86 | informational

@@ -1,0 +1,90 @@
+{
+  "slug": "extra-repayments-calculator",
+  "title": "Extra Repayments Calculator | Loan Term Reducer | DFS",
+  "meta": "See how extra home loan repayments could cut interest and shorten your loan. Add a regular amount or a lump sum, or set a target. Free calculator.",
+  "headline": "Extra Repayments Calculator",
+  "category": "Home Loan Calculator",
+  "h1": "Extra <span class=\"accent\">Repayments</span> Calculator",
+  "sub": "Estimate how much interest and time extra repayments could take off your home loan.",
+  "keywords": [
+    "extra repayments calculator",
+    "mortgage extra repayment calculator",
+    "extra home loan repayments calculator",
+    "mortgage payoff calculator"
+  ],
+  "breadcrumb_name": "Extra Repayments Calculator",
+  "intro": "Paying a little extra on a home loan can reduce the interest charged and bring the end date forward. Enter your loan, then add a regular extra amount, a lump sum or both.",
+  "calculator": {
+    "id": "extra",
+    "preset": {}
+  },
+  "sections": [
+    {
+      "h2": "Why extra repayments can make a difference",
+      "paras": [
+        "Interest is charged on the balance. Every extra dollar that reduces the balance early means less interest on that dollar for the rest of the loan. The effect builds over time, so extra repayments made early tend to have the biggest impact.",
+        "The calculator assumes a fixed rate for the remaining term and monthly repayments. The result is an estimate based on the figures you enter. Lenders calculate interest and repayments in slightly different ways, and fees, rate changes and loan features can change the outcome. Use it to compare options, then check the detail with your lender or a broker."
+      ],
+      "callout": [
+        "Check the rules.",
+        "Some fixed rate loans limit the extra repayments you can make without a fee. Check your loan terms before paying extra."
+      ]
+    },
+    {
+      "h2": "Set a target",
+      "paras": [
+        "Use the optional target field to see how much extra a month could bring the loan end date forward to a particular year. The result is the extra needed on top of your current required repayment."
+      ]
+    },
+    {
+      "h2": "Extra repayments or an offset account",
+      "paras": [
+        "An offset account can reduce interest in a similar way while keeping your money accessible. Compare the two with the <a href=\"/offset-account-calculator\">offset account calculator</a>."
+      ]
+    }
+  ],
+  "link": {
+    "heading": "Thinking about your loan structure?",
+    "text": "A broker may be able to review your loan and compare features such as redraw, offset and repayment options.",
+    "href": "/contact-us",
+    "label": "Talk to a broker"
+  },
+  "faqs": [
+    {
+      "q": "How much could I save by making extra repayments?",
+      "a": [
+        "The saving depends on the amount, how early you start and your rate. Enter your figures above for an estimate of the interest and time saved."
+      ]
+    },
+    {
+      "q": "Is it better to make extra repayments or use an offset account?",
+      "a": [
+        "Both can reduce interest. Extra repayments reduce the balance directly, and you may be able to redraw them depending on your loan. An offset keeps your savings separate and available. Fees and features differ, so compare both against your needs."
+      ]
+    },
+    {
+      "q": "Can I make extra repayments on a fixed rate loan?",
+      "a": [
+        "Many fixed rate loans cap extra repayments in a year or charge a fee above the cap. Check the terms of your loan."
+      ]
+    }
+  ],
+  "sidebar": {
+    "cta": "Tell us about your loan and we may be able to review the features and options.",
+    "facts": [
+      "Regular extra repayment and lump sum",
+      "Optional target term",
+      "Estimates only, not a quote",
+      "Nothing you enter is saved or sent unless you submit the form"
+    ]
+  },
+  "closing_h2": "Talk to a Broker About Your Home Loan",
+  "wa_topic": "extra home loan repayments",
+  "published_label": "December 2026",
+  "published_iso": "2026-12-12",
+  "read_time": "3 min read",
+  "location": "Australia",
+  "page_type": "calculator",
+  "article_section": "Calculators",
+  "breadcrumb_mid": []
+}

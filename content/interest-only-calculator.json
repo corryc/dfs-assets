@@ -1,0 +1,90 @@
+{
+  "slug": "interest-only-calculator",
+  "title": "Interest Only vs Principal and Interest Calculator | DFS",
+  "meta": "Compare interest only and principal and interest loans. See the repayment jump when the interest only period ends and the extra interest over the loan.",
+  "headline": "Interest Only vs Principal and Interest Calculator",
+  "category": "Home Loan Calculator",
+  "h1": "Interest Only vs <span class=\"accent\">Principal and Interest</span>",
+  "sub": "Compare repayments and total interest, and see what could happen when the interest only period ends.",
+  "keywords": [
+    "interest only calculator",
+    "interest only repayment calculator",
+    "interest only vs principal and interest calculator",
+    "interest only mortgage calculator"
+  ],
+  "breadcrumb_name": "Interest Only Calculator",
+  "intro": "Interest only repayments are lower while the period lasts, though the balance does not fall. Enter your loan to compare with principal and interest and see the repayment when the loan reverts.",
+  "calculator": {
+    "id": "io",
+    "preset": {}
+  },
+  "sections": [
+    {
+      "h2": "What the comparison shows",
+      "paras": [
+        "The principal and interest column assumes the loan is repaid over the full term. The interest only column assumes interest only repayments for your chosen period. After that the full balance is repaid over the years that remain, which usually means higher repayments and more total interest.",
+        "Interest only loans often carry a higher rate than principal and interest loans, so the calculator lets you enter both. The result is an estimate based on the figures you enter. Lenders calculate interest and repayments in slightly different ways, and fees, rate changes and loan features can change the outcome. Use it to compare options, then check the detail with your lender or a broker."
+      ],
+      "callout": [
+        "Plan for the switch.",
+        "When the interest only period ends, the repayment can rise noticeably. Check that your budget could handle it before choosing this structure."
+      ]
+    },
+    {
+      "h2": "Who uses interest only loans",
+      "paras": [
+        "Interest only is often used by property investors and by some owner occupiers for a short period. Tax treatment depends on your circumstances, so check with your accountant. Lenders apply their own rules on how long the interest only period can last and may assess serviceability on the principal and interest repayment."
+      ]
+    },
+    {
+      "h2": "See the repayment detail",
+      "paras": [
+        "For a full set of figures on a single loan, including a rate rise check, use the <a href=\"/mortgage-repayment-calculator\">mortgage repayment calculator</a>."
+      ]
+    }
+  ],
+  "link": {
+    "heading": "Not sure which structure suits you?",
+    "text": "A broker may be able to compare lenders and loan structures for your goals. Tax advice comes from your accountant.",
+    "href": "/contact-us",
+    "label": "Talk to a broker"
+  },
+  "faqs": [
+    {
+      "q": "Is interest only cheaper than principal and interest?",
+      "a": [
+        "Interest only has lower repayments during the interest only period. Over the full loan, total interest is usually higher because the balance is not reduced in that time."
+      ]
+    },
+    {
+      "q": "What happens when the interest only period ends?",
+      "a": [
+        "The loan usually reverts to principal and interest. The full balance is then repaid over the remaining term, so repayments may rise. The calculator shows an estimate of the new repayment."
+      ]
+    },
+    {
+      "q": "Can I choose interest only on my own home?",
+      "a": [
+        "Some lenders offer it for owner occupied loans, often for a limited time and with stricter requirements. A broker can check lender policy for your situation."
+      ]
+    }
+  ],
+  "sidebar": {
+    "cta": "Tell us about your plans and we may be able to compare loan structures.",
+    "facts": [
+      "Compares both repayment types",
+      "Shows the repayment jump",
+      "Separate interest only rate input",
+      "Estimates only, not a quote"
+    ]
+  },
+  "closing_h2": "Talk to a Broker About Loan Structure",
+  "wa_topic": "an interest only loan",
+  "published_label": "December 2026",
+  "published_iso": "2026-12-12",
+  "read_time": "3 min read",
+  "location": "Australia",
+  "page_type": "calculator",
+  "article_section": "Calculators",
+  "breadcrumb_mid": []
+}

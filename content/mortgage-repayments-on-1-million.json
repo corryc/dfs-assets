@@ -1,0 +1,94 @@
+{
+  "slug": "mortgage-repayments-on-1-million",
+  "title": "Repayments on a 1 Million Dollar Mortgage | DFS",
+  "meta": "See estimated repayments on a $1,000,000 mortgage. Change the rate, term and repayment type to match your quote. Free calculator with a rate rise check.",
+  "headline": "Repayments on a 1 Million Dollar Mortgage",
+  "category": "Home Loan Calculator",
+  "h1": "Repayments on a <span class=\"accent\">$1 Million</span> Mortgage",
+  "sub": "This calculator is set to a $1,000,000 loan. Adjust the rate and term to see your estimated repayment.",
+  "keywords": [
+    "repayments on 1 million mortgage",
+    "1 million mortgage repayments",
+    "1 million dollar mortgage repayments"
+  ],
+  "breadcrumb_name": "Repayments on a 1 Million Mortgage",
+  "intro": "Many buyers want to see what a $1,000,000 loan could cost. Use the calculator to see an estimated repayment for your rate and term, and to check how a rate rise could change it.",
+  "calculator": {
+    "id": "repayment",
+    "preset": {
+      "amount": 1000000,
+      "years": 30,
+      "rate": 6
+    }
+  },
+  "sections": [
+    {
+      "h2": "What changes the repayment on a $1,000,000 loan",
+      "paras": [
+        "Three things move the repayment: the interest rate, the loan term and whether the loan is principal and interest or interest only. A lower rate or a longer term may reduce the repayment, though a longer term usually means more interest over the life of the loan.",
+        "The rate in the calculator is an example only. Replace it with the rate on your offer. The result is an estimate based on the figures you enter. Lenders calculate interest and repayments in slightly different ways, and fees, rate changes and loan features can change the outcome. Use it to compare options, then check the detail with your lender or a broker."
+      ]
+    },
+    {
+      "h2": "Can I borrow $1,000,000?",
+      "paras": [
+        "How much a lender may lend depends on income, expenses, debts, deposit, the property and the lender's own policy. A loan of this size is assessed against living costs and a buffer on the rate, so a repayment that looks affordable here may not match what a lender approves."
+      ],
+      "callout": [
+        "Not a borrowing estimate.",
+        "This page shows repayments on a loan amount you choose. It does not tell you how much you could borrow."
+      ]
+    },
+    {
+      "h2": "Ways to ease the repayment",
+      "paras": [
+        "Some borrowers look at the loan term, an offset account or a split between fixed and variable rates. Each option has trade-offs and costs. A broker may be able to compare lenders and features against your goals."
+      ],
+      "tip": "Weighing up an offset account? Try the <a href=\"/offset-account-calculator\">offset account calculator</a>, or see what extra repayments could do on the <a href=\"/extra-repayments-calculator\">extra repayments calculator</a>."
+    }
+  ],
+  "link": {
+    "heading": "Looking at a larger loan?",
+    "text": "Higher value loans can involve extra lender checks. A broker may be able to compare lenders and talk through your options.",
+    "href": "/contact-us",
+    "label": "Talk to a broker"
+  },
+  "faqs": [
+    {
+      "q": "What is the repayment on a $1,000,000 mortgage?",
+      "a": [
+        "It depends on the rate, term and repayment type. Enter your rate and term in the calculator above for an estimate."
+      ]
+    },
+    {
+      "q": "How much interest could I pay on a $1,000,000 loan?",
+      "a": [
+        "The calculator shows total interest for the figures you enter. Over a long term the interest can be a large share of the total repaid, which is why rate and term matter."
+      ]
+    },
+    {
+      "q": "Is interest only cheaper on a $1,000,000 loan?",
+      "a": [
+        "Interest only repayments are lower for the interest only period, though the balance does not fall during that time. The loan then reverts to principal and interest over a shorter remaining term, which may mean higher repayments. Try the interest only calculator to compare."
+      ]
+    }
+  ],
+  "sidebar": {
+    "cta": "Tell us about your purchase or refinance and we may be able to outline your options in a short call.",
+    "facts": [
+      "Preset to a $1,000,000 loan",
+      "Change rate, term and type",
+      "Includes a rate rise check",
+      "Estimates only, not a quote"
+    ]
+  },
+  "closing_h2": "Talk to a Broker About a Larger Home Loan",
+  "wa_topic": "a $1 million home loan",
+  "published_label": "December 2026",
+  "published_iso": "2026-12-12",
+  "read_time": "3 min read",
+  "location": "Australia",
+  "page_type": "calculator",
+  "article_section": "Calculators",
+  "breadcrumb_mid": []
+}

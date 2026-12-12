@@ -1,0 +1,46 @@
+/* DFS calculator widget. Inlined after dfs-blog-base.css by scripts/build_pages.py.
+   Uses locked palette variables only. Radii 6px and 12px. Breakpoints 960px and 600px only. No gradients. */
+.dfs-calc { margin: 28px 0 40px; border: 1px solid var(--border); border-radius: 12px; background: var(--white); overflow: hidden; }
+.dfs-calc-grid { display: grid; grid-template-columns: 1fr 1fr; }
+.dfs-calc-inputs { padding: 28px; background: var(--off-white); border-right: 1px solid var(--border); }
+.dfs-calc-results { padding: 28px; }
+.dfs-calc-title { font-size: 18px; font-weight: 800; color: var(--navy); margin: 0 0 18px; padding: 0; border: 0; }
+.dfs-calc-field { margin-bottom: 16px; }
+.dfs-calc-field label { display: block; font-size: 13px; font-weight: 700; color: var(--text-mid); margin-bottom: 6px; }
+.dfs-calc-input { position: relative; }
+.dfs-calc-field input, .dfs-calc-field select { width: 100%; box-sizing: border-box; font-family: 'Manrope', sans-serif; font-size: 16px; font-weight: 600; color: var(--navy); background: var(--white); border: 1px solid var(--border); border-radius: 6px; padding: 12px 14px; min-height: 46px; }
+.dfs-calc-field input:focus, .dfs-calc-field select:focus { outline: 2px solid var(--blue); outline-offset: 1px; border-color: var(--blue); }
+.dfs-calc-unit { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); font-weight: 700; color: var(--text-light); pointer-events: none; }
+.dfs-calc-unit-end { left: auto; right: 14px; }
+.dfs-calc-input input[data-kind="money"] { padding-left: 28px; }
+.dfs-calc-input input[data-kind="pct"] { padding-right: 32px; }
+.dfs-calc-hero { background: var(--navy); color: var(--white); border-radius: 12px; padding: 22px 24px; margin-bottom: 18px; }
+.dfs-calc-hero-label { font-size: 13px; font-weight: 600; opacity: 0.85; margin-bottom: 4px; }
+.dfs-calc-hero-value { font-size: 34px; font-weight: 800; line-height: 1.15; word-break: break-word; }
+.dfs-calc-rows { margin: 0 0 18px; }
+.dfs-calc-rows > div { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--border); }
+.dfs-calc-rows dt { font-size: 14px; color: var(--text-mid); margin: 0; }
+.dfs-calc-rows dd { font-size: 14px; font-weight: 700; color: var(--navy); margin: 0; text-align: right; }
+.dfs-calc-sub { font-size: 16px; font-weight: 800; color: var(--navy); margin: 22px 0 6px; }
+.dfs-calc-note { font-size: 13px; color: var(--text-mid); margin: 8px 0 12px; line-height: 1.5; }
+.dfs-calc-table { width: 100%; border-collapse: collapse; font-size: 14px; margin-bottom: 12px; }
+.dfs-calc-table th { text-align: left; font-weight: 700; color: var(--text-mid); padding: 8px 6px; border-bottom: 2px solid var(--border); }
+/* numeric columns right-aligned */
+.dfs-calc-table th:not(:first-child), .dfs-calc-table td:not(:first-child) { text-align: right; }
+.dfs-calc-table td { padding: 8px 6px; border-bottom: 1px solid var(--border); color: var(--navy); font-weight: 600; }
+.dfs-calc-error { background: var(--amber-light); border-left: 4px solid var(--amber); border-radius: 0 10px 10px 0; padding: 14px 18px; margin-bottom: 14px; }
+.dfs-calc-error p { margin: 0 0 4px; font-size: 14px; color: var(--navy); }
+.dfs-calc-cta { width: 100%; font-family: 'Manrope', sans-serif; font-size: 16px; font-weight: 700; color: var(--white); background: var(--blue); border: 0; border-radius: 6px; padding: 14px 20px; cursor: pointer; margin-top: 4px; }
+.dfs-calc-cta:hover { background: var(--blue-dark); }
+.dfs-calc-disclaimer { font-size: 13px; color: var(--text-mid); line-height: 1.5; margin: 14px 0 0; }
+@media (max-width: 960px) {
+  .dfs-calc-grid { grid-template-columns: 1fr; }
+  .dfs-calc-inputs { border-right: 0; border-bottom: 1px solid var(--border); }
+}
+@media (max-width: 600px) {
+  .dfs-calc-inputs, .dfs-calc-results { padding: 20px 16px; }
+  .dfs-calc-hero-value { font-size: 28px; }
+  .dfs-calc-rows > div { flex-direction: column; gap: 2px; }
+  .dfs-calc-rows dd { text-align: left; }
+  .dfs-calc-table { font-size: 13px; }
+}

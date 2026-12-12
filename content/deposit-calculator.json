@@ -1,0 +1,90 @@
+{
+  "slug": "deposit-calculator",
+  "title": "Home Deposit Calculator | Savings Goal | DFS",
+  "meta": "Work out how long it could take to save a home deposit, or how much to save each month. Enter the price, deposit percentage and your savings. Free calculator.",
+  "headline": "Home Deposit Savings Calculator",
+  "category": "First Home Buyer Calculator",
+  "h1": "Home <span class=\"accent\">Deposit</span> Calculator",
+  "sub": "Estimate how long it could take to reach your deposit, or how much to put aside each month.",
+  "keywords": [
+    "deposit calculator",
+    "home deposit calculator",
+    "savings goal calculator",
+    "how long to save for a house deposit"
+  ],
+  "breadcrumb_name": "Home Deposit Calculator",
+  "intro": "Pick a property price and deposit percentage, then add what you have saved. The calculator estimates the time to reach the deposit or the monthly amount to hit a date.",
+  "calculator": {
+    "id": "deposit",
+    "preset": {}
+  },
+  "sections": [
+    {
+      "h2": "How the deposit goal is worked out",
+      "paras": [
+        "The deposit is the price multiplied by the deposit percentage. The calculator adds your monthly savings and interest on the balance, shown before tax, until the goal is reached. Switch the mode to work out how much to save each month for a target date.",
+        "This covers the deposit only. Buying a home also involves stamp duty, legal costs and lender fees, so allow for these when planning. The result is an estimate based on the figures you enter. Lenders calculate interest and repayments in slightly different ways, and fees, rate changes and loan features can change the outcome. Use it to compare options, then check the detail with your lender or a broker."
+      ],
+      "callout": [
+        "Deposit size matters.",
+        "Lenders mortgage insurance may apply when the deposit is under 20 percent of the price. A larger deposit may reduce or remove this cost."
+      ]
+    },
+    {
+      "h2": "Ways to build a deposit",
+      "paras": [
+        "Some first home buyers use government schemes or the First Home Super Saver Scheme, subject to eligibility. Rules and caps change, so check the current details with the relevant government source or speak with a broker."
+      ]
+    },
+    {
+      "h2": "Check the repayments",
+      "paras": [
+        "Once you have a target loan amount, see the likely repayments on the <a href=\"/mortgage-repayment-calculator\">mortgage repayment calculator</a>."
+      ]
+    }
+  ],
+  "link": {
+    "heading": "Planning your first home purchase?",
+    "text": "A broker may be able to talk through deposit options, schemes and loan features for first home buyers.",
+    "href": "/contact-us",
+    "label": "Talk to a broker"
+  },
+  "faqs": [
+    {
+      "q": "How much deposit do I need to buy a home?",
+      "a": [
+        "Many lenders prefer a deposit of 20 percent. Some lend with a smaller deposit, which can add costs such as lenders mortgage insurance. Eligibility for government schemes may also affect the amount needed."
+      ]
+    },
+    {
+      "q": "Does the calculator include stamp duty?",
+      "a": [
+        "No. It covers the deposit only. Stamp duty, legal fees and other purchase costs are separate and need to be planned for."
+      ]
+    },
+    {
+      "q": "Is interest on my savings included?",
+      "a": [
+        "Yes, you can enter a savings rate. Interest is shown before tax, and savings account rates can change."
+      ]
+    }
+  ],
+  "sidebar": {
+    "cta": "Tell us your plans and we may be able to talk through deposit options.",
+    "facts": [
+      "Time to goal or monthly amount",
+      "Includes savings interest",
+      "Deposit only, not other costs",
+      "Estimates only, not a quote"
+    ]
+  },
+  "closing_h2": "Talk to a Broker About Buying Your Home",
+  "wa_topic": "saving a home deposit",
+  "published_label": "December 2026",
+  "published_iso": "2026-12-12",
+  "read_time": "3 min read",
+  "location": "Australia",
+  "page_type": "calculator",
+  "article_section": "Calculators",
+  "breadcrumb_mid": []
+}

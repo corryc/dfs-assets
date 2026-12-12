@@ -1,0 +1,90 @@
+{
+  "slug": "offset-account-calculator",
+  "title": "Offset Account Calculator | Interest Saved | DFS",
+  "meta": "See how an offset account could reduce interest and shorten your home loan. Enter your balance, rate and offset amount for an estimate. Free to use.",
+  "headline": "Offset Account Calculator",
+  "category": "Home Loan Calculator",
+  "h1": "Offset <span class=\"accent\">Account</span> Calculator",
+  "sub": "Estimate the interest an offset account could save and how much time it could take off your loan.",
+  "keywords": [
+    "offset account calculator",
+    "mortgage offset calculator",
+    "offset calculator",
+    "mortgage calculator with offset"
+  ],
+  "breadcrumb_name": "Offset Account Calculator",
+  "intro": "An offset account is a transaction or savings account linked to your home loan. The balance is taken off the loan balance when interest is worked out. Enter your figures to see an estimate.",
+  "calculator": {
+    "id": "offset",
+    "preset": {}
+  },
+  "sections": [
+    {
+      "h2": "How an offset account works",
+      "paras": [
+        "Interest is charged on the loan balance less the offset balance. If you owe $600,000 and hold $50,000 in the offset, interest is generally worked out on $550,000. Your repayment stays the same, so more of it goes to principal and the loan may be paid off sooner.",
+        "The calculator assumes the offset balance stays in the account for the whole loan, plus any monthly top-up you enter. In practice balances move around, so treat the result as a guide. The result is an estimate based on the figures you enter. Lenders calculate interest and repayments in slightly different ways, and fees, rate changes and loan features can change the outcome. Use it to compare options, then check the detail with your lender or a broker."
+      ],
+      "callout": [
+        "Offset or redraw?",
+        "A redraw facility lets you take back extra repayments you have made. An offset keeps your savings separate and can reduce interest in a similar way. Features, fees and access rules differ between lenders."
+      ]
+    },
+    {
+      "h2": "What to compare",
+      "paras": [
+        "Offset accounts are often linked to loans with an annual package fee or a different rate. Whether the saving outweighs the cost depends on the size of your balance and how long it stays there. Ask for the full fees and rate before you decide."
+      ]
+    },
+    {
+      "h2": "Other ways to reduce interest",
+      "paras": [
+        "Extra repayments can have a similar effect. See what a regular extra amount could do on the <a href=\"/extra-repayments-calculator\">extra repayments calculator</a>."
+      ]
+    }
+  ],
+  "link": {
+    "heading": "Comparing loans with an offset account?",
+    "text": "A broker may be able to compare lenders and offset features for your situation, including fees and rate differences.",
+    "href": "/refinance",
+    "label": "Learn about refinancing"
+  },
+  "faqs": [
+    {
+      "q": "How much could an offset account save me?",
+      "a": [
+        "It depends on the loan size, rate, offset balance and how long the money stays in the account. Enter your figures above for an estimate."
+      ]
+    },
+    {
+      "q": "Is interest on an offset account taxed?",
+      "a": [
+        "The benefit of an offset comes from paying less interest on the loan, not from earning interest on the balance. Tax treatment can differ, especially for investment loans, so check with your accountant."
+      ]
+    },
+    {
+      "q": "Does the offset balance need to equal the loan?",
+      "a": [
+        "No. Any balance reduces the interest charged. If the offset balance is at or above the loan balance, interest on the loan may be reduced to zero for that period."
+      ]
+    }
+  ],
+  "sidebar": {
+    "cta": "Tell us what you are looking for in a loan and we may be able to compare offset options.",
+    "facts": [
+      "Estimates interest saved and time saved",
+      "Optional monthly top-up to the offset",
+      "Estimates only, not a quote",
+      "Nothing you enter is saved or sent unless you submit the form"
+    ]
+  },
+  "closing_h2": "Talk to a Broker About Offset Accounts",
+  "wa_topic": "an offset account",
+  "published_label": "December 2026",
+  "published_iso": "2026-12-12",
+  "read_time": "3 min read",
+  "location": "Australia",
+  "page_type": "calculator",
+  "article_section": "Calculators",
+  "breadcrumb_mid": []
+}

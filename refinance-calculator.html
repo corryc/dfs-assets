@@ -1,0 +1,1908 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="page-type" content="calculator">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Refinance Calculator | Home Loan Savings | DFS</title>
+  <meta name="description" content="Compare your current home loan with a new one. See an estimated monthly saving, switching costs and how long it could take to break even. Free calculator.">
+  <meta property="og:title" content="Refinance Calculator | Home Loan Savings | DFS">
+  <meta property="og:description" content="Compare your current home loan with a new one. See an estimated monthly saving, switching costs and how long it could take to break even. Free calculator.">
+  <meta property="og:url" content="https://digitalfinancesolutions.com.au/refinance-calculator">
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Refinance Calculator",
+      "description": "Compare your current home loan with a new one. See an estimated monthly saving, switching costs and how long it could take to break even. Free calculator.",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "author": {
+        "@type": "Organization",
+        "name": "Digital Finance Solutions",
+        "url": "https://digitalfinancesolutions.com.au"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Digital Finance Solutions",
+        "url": "https://digitalfinancesolutions.com.au",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://digitalfinancesolutions.com.au/dfs-logo.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://digitalfinancesolutions.com.au/refinance-calculator"
+      },
+      "articleSection": "Calculators",
+      "keywords": [
+        "refinance calculator",
+        "home loan refinance calculator",
+        "mortgage refinance calculator",
+        "refinance savings calculator"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I know if refinancing is worth it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Compare the monthly saving with the costs of switching. If the saving recovers the costs in a short time and the new loan suits your needs, switching may be worth considering. The calculator shows the break-even point."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does it cost to refinance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Costs vary by lender and loan. Common ones include a discharge fee, an application or settlement fee and, for fixed rate loans, a break cost. Ask each lender for a full list."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does refinancing affect my credit file?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A loan application usually leads to a credit enquiry, which is recorded on your credit file. Several applications in a short time may be noted by lenders."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I borrow more when I refinance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Some borrowers refinance to access equity for renovations or other purposes. Lenders assess this against your income, expenses and the property value. A broker can talk through the options."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://digitalfinancesolutions.com.au/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Refinance Calculator",
+          "item": "https://digitalfinancesolutions.com.au/refinance-calculator"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+/**
+ * DFS BLOG BASE STYLES — LOCKED TEMPLATE
+ *
+ * STATUS: LOCKED 2026-07-23
+ * RULE: This file defines ALL allowed styles. NO custom CSS files allowed.
+ * RULE: NO color customization. NO padding variations. NO font changes.
+ *
+ * DO NOT MODIFY. Copy this entire file into every blog <style> tag.
+ */
+
+:root {
+  /* BACKGROUND COLORS — USE ONLY THESE */
+  --white:       #ffffff;      /* Page background */
+  --off-white:   #f5f7fa;      /* Light sections, tip cards */
+  --light-grey:  #eef1f6;      /* Alternate light sections */
+  --border:      #dde3ed;      /* Borders only */
+
+  /* PRIMARY BRAND COLORS */
+  --navy:        #0d1b2e;      /* Hero bg, headings, dark text */
+  --blue:        #0052cc;      /* Primary buttons, CTA cards */
+  --blue-dark:   #003d99;      /* Button hover state */
+  --blue-light:  #e8f0ff;      /* Intro box background ONLY */
+
+  /* ACCENT COLORS */
+  --teal:        #00a896;      /* Icon strokes, callout borders, highlights */
+  --teal-light:  #e6f7f5;      /* Callout backgrounds, pros cards */
+  --amber:       #f59e0b;      /* Warning box borders */
+  --amber-light: #fffbeb;      /* Warning box backgrounds */
+
+  /* TEXT COLORS */
+  --text-dark:   #0d1b2e;      /* Body text, headings */
+  --text-mid:    #3d4f6b;      /* Secondary text */
+  --text-light:  #6b7c99;      /* Tertiary text, labels */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: var(--white);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+/* ========== TYPOGRAPHY (LOCKED) ========== */
+
+h1 {
+  font-size: clamp(28px, 4vw, 46px);
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--text-dark);
+  margin-bottom: 16px;
+}
+
+h1 .accent {
+  color: var(--teal);
+}
+
+h2 {
+  font-size: clamp(20px, 2.5vw, 26px);
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--text-dark);
+  margin-top: 32px;
+  margin-bottom: 16px;
+}
+
+h3 {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--text-dark);
+  margin-top: 24px;
+  margin-bottom: 12px;
+}
+
+body {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--text-dark);
+}
+
+p {
+  margin-bottom: 16px;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+small {
+  font-size: 14px;
+  color: var(--text-light);
+}
+
+/* ========== HERO SECTION ========== */
+
+.blog-hero {
+  background: linear-gradient(135deg, var(--navy) 0%, #0f2138 100%);
+  padding: clamp(56px, 10vw, 80px) clamp(20px, 5vw, 40px);
+  color: var(--white);
+  position: relative;
+}
+
+.blog-hero-inner {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.blog-category {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 16px;
+}
+
+.blog-category-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background-color: var(--teal);
+  border-radius: 50%;
+}
+
+.blog-hero h1 {
+  color: var(--white);
+  margin-bottom: 12px;
+}
+
+.blog-hero-sub {
+  font-size: 18px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 32px;
+  max-width: 600px;
+}
+
+.blog-meta {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.blog-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.blog-meta-item svg {
+  width: 15px;
+  height: 15px;
+  stroke: rgba(255, 255, 255, 0.4);
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+
+/* ========== MAIN ARTICLE + SIDEBAR GRID ========== */
+
+.blog-body {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: clamp(40px, 8vw, 80px) clamp(20px, 5vw, 40px);
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 56px;
+}
+
+.blog-article {
+  min-width: 0;
+}
+
+.sidebar {
+  position: sticky;
+  top: 40px;
+  height: fit-content;
+}
+
+/* ========== INTRO BOX (LOCKED) ========== */
+
+.intro-box {
+  background: var(--blue-light);
+  border-left: 4px solid var(--blue);
+  padding: 22px 26px;
+  border-radius: 0 10px 10px 0;
+  margin-bottom: 32px;
+}
+
+.intro-box p {
+  margin-bottom: 0;
+  color: var(--text-dark);
+  line-height: 1.7;
+}
+
+.intro-box strong {
+  color: var(--blue);
+}
+
+/* ========== CALLOUT BOXES (LOCKED) ========== */
+
+.callout {
+  background: var(--teal-light);
+  border-left: 4px solid var(--teal);
+  padding: 16px 20px;
+  border-radius: 0 10px 10px 0;
+  margin: 24px 0;
+}
+
+.callout p {
+  margin-bottom: 0;
+  color: var(--text-dark);
+}
+
+.callout strong {
+  color: var(--teal);
+}
+
+/* ========== WARNING/AMBER BOXES (LOCKED) ========== */
+
+.warning {
+  background: var(--amber-light);
+  border-left: 4px solid var(--amber);
+  padding: 16px 20px;
+  border-radius: 0 10px 10px 0;
+  margin: 24px 0;
+}
+
+.warning p {
+  margin-bottom: 0;
+  color: var(--text-dark);
+}
+
+.warning strong {
+  color: var(--amber);
+}
+
+/* ========== TIP/INFO CARDS (LOCKED) ========== */
+
+.tip-card {
+  background: var(--off-white);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  margin: 24px 0;
+}
+
+.tip-card p {
+  margin-bottom: 0;
+  color: var(--text-mid);
+}
+
+.tip-card strong {
+  color: var(--text-dark);
+}
+
+/* ========== CHECKLIST ITEMS ========== */
+
+.checklist {
+  list-style: none;
+  margin: 20px 0;
+  padding: 0;
+}
+
+.checklist li {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding: 0;
+  align-items: flex-start;
+}
+
+.checklist li::before {
+  content: "✓";
+  color: var(--teal);
+  font-weight: 700;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+/* ========== PROS/CONS BOXES (LOCKED) ========== */
+
+.pros-cons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin: 32px 0;
+}
+
+.pros-box,
+.cons-box {
+  border-left: 4px solid;
+  padding: 16px 20px;
+  border-radius: 0 10px 10px 0;
+}
+
+.pros-box {
+  background: var(--teal-light);
+  border-left-color: var(--teal);
+}
+
+.cons-box {
+  background: var(--amber-light);
+  border-left-color: var(--amber);
+}
+
+.pros-box h4,
+.cons-box h4 {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.pros-box p,
+.cons-box p {
+  font-size: 14px;
+  margin-bottom: 0;
+  color: var(--text-dark);
+}
+
+/* ========== INTERNAL LINK BLOCK (LOCKED — REQUIRED) ========== */
+
+.internal-link-block {
+  background: var(--light-grey);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  padding: 32px 24px;
+  margin: 56px 0;
+  text-align: center;
+}
+
+.internal-link-block h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: var(--text-dark);
+}
+
+.internal-link-block p {
+  margin-bottom: 20px;
+  color: var(--text-mid);
+  font-size: 15px;
+}
+
+.internal-link-block a {
+  display: inline-block;
+  background: var(--blue);
+  color: var(--white);
+  padding: 14px 32px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.internal-link-block a:hover {
+  background: var(--blue-dark);
+  transform: translateY(-1px);
+}
+
+/* ========== FAQ ACCORDION (LOCKED ANIMATION) ========== */
+
+.faq-section {
+  margin: 56px 0;
+}
+
+.faq-item {
+  border-bottom: 1.5px solid var(--border);
+  padding: 20px 0;
+}
+
+.faq-item:first-child {
+  padding-top: 0;
+}
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  background: none;
+  border: none;
+  width: 100%;
+  text-align: left;
+  padding: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-dark);
+  font-family: inherit;
+  transition: color 0.2s;
+}
+
+.faq-question:hover {
+  color: var(--blue);
+}
+
+.faq-toggle {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--teal);
+  transition: transform 0.25s ease;
+  flex-shrink: 0;
+  margin-left: 16px;
+}
+
+.faq-item.open .faq-toggle {
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition: max-height 0.25s ease, opacity 0.25s ease;
+  margin-top: 16px;
+}
+
+.faq-item.open .faq-answer {
+  max-height: 400px;
+  opacity: 1;
+}
+
+.faq-answer p {
+  color: var(--text-mid);
+  margin-bottom: 12px;
+}
+
+.faq-answer p:last-child {
+  margin-bottom: 0;
+}
+
+/* ========== SIDEBAR CTA CARD (LOCKED) ========== */
+
+.sidebar-cta {
+  background: var(--blue);
+  color: var(--white);
+  padding: 24px;
+  border-radius: 12px;
+  margin-bottom: 32px;
+}
+
+.sidebar-cta h3 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 16px;
+  color: var(--white);
+}
+
+.sidebar-cta p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.sidebar-cta button {
+  width: 100%;
+  padding: 14px 32px;
+  background: var(--white);
+  color: var(--blue);
+  border: none;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  font-family: inherit;
+}
+
+.sidebar-cta button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 82, 204, 0.25);
+}
+
+/* ========== SIDEBAR QUICK FACTS (LOCKED) ========== */
+
+.sidebar-facts {
+  background: var(--off-white);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.sidebar-facts h4 {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: var(--text-dark);
+}
+
+.sidebar-facts ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar-facts li {
+  font-size: 14px;
+  color: var(--text-mid);
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.sidebar-facts li:last-child {
+  border-bottom: none;
+}
+
+/* ========== CONTACT FORM SECTION ========== */
+
+.form-section {
+  background: var(--off-white);
+  padding: clamp(40px, 8vw, 80px) clamp(20px, 5vw, 40px);
+  margin: 56px auto 0;
+  max-width: 100%;
+}
+
+.form-section-inner {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.form-section h2 {
+  text-align: center;
+  margin-top: 0;
+}
+
+.dfs-field {
+  margin-bottom: 20px;
+}
+
+.dfs-field label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+.dfs-field input,
+.dfs-field textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1.5px solid var(--border);
+  border-radius: 6px;
+  font-size: 15px;
+  font-family: inherit;
+  color: var(--text-dark);
+  background: var(--white);
+  transition: border-color 0.2s;
+}
+
+.dfs-field input:focus,
+.dfs-field textarea:focus {
+  outline: none;
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(0, 82, 204, 0.1);
+}
+
+.dfs-field textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.dfs-field input::placeholder,
+.dfs-field textarea::placeholder {
+  color: var(--text-light);
+}
+
+.dfs-form-submit {
+  width: 100%;
+  padding: 14px 32px;
+  background: var(--blue);
+  color: var(--white);
+  border: none;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+  font-family: inherit;
+  margin-top: 24px;
+}
+
+.dfs-form-submit:hover {
+  background: var(--blue-dark);
+  transform: translateY(-1px);
+}
+
+.dfs-form-note {
+  font-size: 12px;
+  color: var(--text-light);
+  text-align: center;
+  margin-top: 16px;
+  line-height: 1.6;
+}
+
+/* ========== CLOSING CTA BAND (LOCKED) ========== */
+
+.closing-cta {
+  background: var(--blue);
+  color: var(--white);
+  padding: clamp(56px, 10vw, 80px) clamp(20px, 5vw, 40px);
+  text-align: center;
+}
+
+.closing-cta-inner {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.closing-cta-eyebrow {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 12px;
+}
+
+.closing-cta h2 {
+  color: var(--white);
+  margin: 0 0 24px 0;
+  font-size: clamp(24px, 3.5vw, 36px);
+}
+
+.closing-cta-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.btn-white-solid {
+  background: var(--white);
+  color: var(--blue);
+  border: none;
+  padding: 14px 32px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  transition: transform 0.2s, box-shadow 0.2s;
+  font-family: inherit;
+}
+
+.btn-white-solid:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.btn-whatsapp {
+  background: #25d366;
+  color: var(--white);
+  border: none;
+  padding: 14px 32px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  font-family: inherit;
+}
+
+.btn-whatsapp:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(37, 211, 102, 0.35);
+}
+
+/* ========== MOBILE RESPONSIVE (LOCKED BREAKPOINTS ONLY) ========== */
+
+/* BREAKPOINT 1: 960px and below */
+@media (max-width: 960px) {
+  .blog-body {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .sidebar {
+    position: static;
+    order: -1;
+    width: 100%;
+  }
+
+  .sidebar-cta {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+  }
+
+  .sidebar-cta h3 {
+    flex: 1;
+    margin: 0;
+  }
+
+  .sidebar-cta p {
+    display: none;
+  }
+
+  .sidebar-cta button {
+    width: auto;
+    white-space: nowrap;
+  }
+
+  .pros-cons {
+    grid-template-columns: 1fr;
+  }
+
+  .blog-meta {
+    flex-wrap: wrap;
+  }
+}
+
+/* BREAKPOINT 2: 600px and below */
+@media (max-width: 600px) {
+  .blog-hero {
+    padding: 48px 20px 40px;
+  }
+
+  .blog-hero h1 {
+    font-size: 24px;
+  }
+
+  .blog-hero-sub {
+    font-size: 15px;
+  }
+
+  .blog-meta {
+    gap: 16px;
+  }
+
+  .blog-meta-item {
+    font-size: 13px;
+  }
+
+  .blog-body {
+    padding: 40px 20px;
+    gap: 32px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  .form-section {
+    padding: 40px 20px;
+  }
+
+  .closing-cta {
+    padding: 56px 20px;
+  }
+
+  .closing-cta-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn-white-solid,
+  .btn-whatsapp {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .sidebar-cta {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .sidebar-cta button {
+    width: 100%;
+  }
+}
+
+  </style>
+  <style>
+/* DFS calculator widget. Inlined after dfs-blog-base.css by scripts/build_pages.py.
+   Uses locked palette variables only. Radii 6px and 12px. Breakpoints 960px and 600px only. No gradients. */
+.dfs-calc { margin: 28px 0 40px; border: 1px solid var(--border); border-radius: 12px; background: var(--white); overflow: hidden; }
+.dfs-calc-grid { display: grid; grid-template-columns: 1fr 1fr; }
+.dfs-calc-inputs { padding: 28px; background: var(--off-white); border-right: 1px solid var(--border); }
+.dfs-calc-results { padding: 28px; }
+.dfs-calc-title { font-size: 18px; font-weight: 800; color: var(--navy); margin: 0 0 18px; padding: 0; border: 0; }
+.dfs-calc-field { margin-bottom: 16px; }
+.dfs-calc-field label { display: block; font-size: 13px; font-weight: 700; color: var(--text-mid); margin-bottom: 6px; }
+.dfs-calc-input { position: relative; }
+.dfs-calc-field input, .dfs-calc-field select { width: 100%; box-sizing: border-box; font-family: 'Manrope', sans-serif; font-size: 16px; font-weight: 600; color: var(--navy); background: var(--white); border: 1px solid var(--border); border-radius: 6px; padding: 12px 14px; min-height: 46px; }
+.dfs-calc-field input:focus, .dfs-calc-field select:focus { outline: 2px solid var(--blue); outline-offset: 1px; border-color: var(--blue); }
+.dfs-calc-unit { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); font-weight: 700; color: var(--text-light); pointer-events: none; }
+.dfs-calc-unit-end { left: auto; right: 14px; }
+.dfs-calc-input input[data-kind="money"] { padding-left: 28px; }
+.dfs-calc-input input[data-kind="pct"] { padding-right: 32px; }
+.dfs-calc-hero { background: var(--navy); color: var(--white); border-radius: 12px; padding: 22px 24px; margin-bottom: 18px; }
+.dfs-calc-hero-label { font-size: 13px; font-weight: 600; opacity: 0.85; margin-bottom: 4px; }
+.dfs-calc-hero-value { font-size: 34px; font-weight: 800; line-height: 1.15; word-break: break-word; }
+.dfs-calc-rows { margin: 0 0 18px; }
+.dfs-calc-rows > div { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--border); }
+.dfs-calc-rows dt { font-size: 14px; color: var(--text-mid); margin: 0; }
+.dfs-calc-rows dd { font-size: 14px; font-weight: 700; color: var(--navy); margin: 0; text-align: right; }
+.dfs-calc-sub { font-size: 16px; font-weight: 800; color: var(--navy); margin: 22px 0 6px; }
+.dfs-calc-note { font-size: 13px; color: var(--text-mid); margin: 8px 0 12px; line-height: 1.5; }
+.dfs-calc-table { width: 100%; border-collapse: collapse; font-size: 14px; margin-bottom: 12px; }
+.dfs-calc-table th { text-align: left; font-weight: 700; color: var(--text-mid); padding: 8px 6px; border-bottom: 2px solid var(--border); }
+/* numeric columns right-aligned */
+.dfs-calc-table th:not(:first-child), .dfs-calc-table td:not(:first-child) { text-align: right; }
+.dfs-calc-table td { padding: 8px 6px; border-bottom: 1px solid var(--border); color: var(--navy); font-weight: 600; }
+.dfs-calc-error { background: var(--amber-light); border-left: 4px solid var(--amber); border-radius: 0 10px 10px 0; padding: 14px 18px; margin-bottom: 14px; }
+.dfs-calc-error p { margin: 0 0 4px; font-size: 14px; color: var(--navy); }
+.dfs-calc-cta { width: 100%; font-family: 'Manrope', sans-serif; font-size: 16px; font-weight: 700; color: var(--white); background: var(--blue); border: 0; border-radius: 6px; padding: 14px 20px; cursor: pointer; margin-top: 4px; }
+.dfs-calc-cta:hover { background: var(--blue-dark); }
+.dfs-calc-disclaimer { font-size: 13px; color: var(--text-mid); line-height: 1.5; margin: 14px 0 0; }
+@media (max-width: 960px) {
+  .dfs-calc-grid { grid-template-columns: 1fr; }
+  .dfs-calc-inputs { border-right: 0; border-bottom: 1px solid var(--border); }
+}
+@media (max-width: 600px) {
+  .dfs-calc-inputs, .dfs-calc-results { padding: 20px 16px; }
+  .dfs-calc-hero-value { font-size: 28px; }
+  .dfs-calc-rows > div { flex-direction: column; gap: 2px; }
+  .dfs-calc-rows dd { text-align: left; }
+  .dfs-calc-table { font-size: 13px; }
+}
+
+  </style>
+
+  <script src="https://corryc.github.io/dfs-assets/dfs-nav-loader.js"></script>
+  <link rel="canonical" href="https://digitalfinancesolutions.com.au/refinance-calculator">
+</head>
+<body>
+
+<!-- NAV INJECTED BY LOADER -->
+
+<section class="blog-hero">
+  <div class="blog-hero-inner">
+    <div class="blog-category"><span class="blog-category-dot"></span>Refinance Calculator</div>
+    <h1><span class="accent">Refinance</span> Calculator</h1>
+    <p class="blog-hero-sub">Compare your current loan with a new one and see whether switching could be worth it after costs.</p>
+
+    <div class="blog-meta">
+      <div class="blog-meta-item">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+        <span>3 min read</span>
+      </div>
+      <div class="blog-meta-item">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><polyline points="13 2 13 9 20 9"></polyline></svg>
+        <span>December 2026</span>
+      </div>
+      <div class="blog-meta-item">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+        <span>Australia</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="blog-body">
+  <article class="blog-article">
+    <div class="intro-box">
+      <p>Switching lenders can lower your repayments, though the new loan has costs and the saving needs to cover them. Enter your current loan and the new offer to see the estimated saving and break-even point.</p>
+    </div>
+
+    <div class="dfs-calc" data-calc="refinance" data-preset='{}'></div>
+
+    <h2>What the calculator compares</h2>
+    <p>It compares the repayment on your current loan with the repayment on the new loan for the same balance. It then adds the switching costs you enter, less any cashback, to estimate how many months of savings are needed to recover them.</p>
+    <p>The new term starts at the time remaining on your current loan. If you choose a longer term, the repayment may fall while the total interest rises, and the calculator flags this. The result is an estimate based on the figures you enter. Lenders calculate interest and repayments in slightly different ways, and fees, rate changes and loan features can change the outcome. Use it to compare options, then check the detail with your lender or a broker.</p>
+    <div class="callout">
+      <p><strong>Count every cost.</strong> Switching costs can include a discharge fee from your current lender, an application fee, valuation or settlement fees and any break cost on a fixed rate loan.</p>
+    </div>
+
+    <h2>Beyond the rate</h2>
+    <p>A lower rate is one part of the picture. Features such as an offset account, redraw, extra repayment rules and ongoing fees also matter. Cashback offers often come with conditions, such as staying with the lender for a set period. Features such as an offset can be compared with the <a href="/offset-account-calculator">offset account calculator</a>.</p>
+
+    <h2>When it may be worth looking</h2>
+    <p>Many borrowers look at refinancing when a fixed rate ends, when their circumstances change or when they want to release equity. A broker may be able to compare lenders and check whether switching suits you.</p>
+
+    <div class="internal-link-block">
+      <h3>Want a review of your current loan?</h3>
+      <p>See what a loan review covers and what could be worth checking before you switch.</p>
+      <a href="/refinance">Learn about refinancing</a>
+    </div>
+
+    <div class="faq-section">
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>How do I know if refinancing is worth it?</span>
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Compare the monthly saving with the costs of switching. If the saving recovers the costs in a short time and the new loan suits your needs, switching may be worth considering. The calculator shows the break-even point.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>What does it cost to refinance?</span>
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Costs vary by lender and loan. Common ones include a discharge fee, an application or settlement fee and, for fixed rate loans, a break cost. Ask each lender for a full list.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>Does refinancing affect my credit file?</span>
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>A loan application usually leads to a credit enquiry, which is recorded on your credit file. Several applications in a short time may be noted by lenders.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>Can I borrow more when I refinance?</span>
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Some borrowers refinance to access equity for renovations or other purposes. Lenders assess this against your income, expenses and the property value. A broker can talk through the options.</p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <aside class="sidebar">
+    <div class="sidebar-cta">
+      <h3>Ready to get started?</h3>
+      <p>Tell us about your current loan and we may be able to compare lenders for you.</p>
+      <button onclick="document.querySelector('.form-section').scrollIntoView({behavior: 'smooth'})">Book Free Call</button>
+    </div>
+
+    <div class="sidebar-facts">
+      <h4>Quick Facts</h4>
+      <ul>
+        <li>Monthly saving and break-even point</li>
+        <li>Includes switching costs and cashback</li>
+        <li>Flags longer-term trade-offs</li>
+        <li>Estimates only, not a quote</li>
+      </ul>
+    </div>
+  </aside>
+</section>
+
+<!-- ===== CONTACT FORM SECTION (LOCKED) ===== -->
+<section class="form-section">
+  <div class="form-section-inner">
+    <h2>Send Your Details</h2>
+    <p>We'll get back to you within 24 hours with tailored solutions.</p>
+
+    <form name="refinance-calculator-enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you">
+      <input type="hidden" name="form-name" value="refinance-calculator-enquiry">
+      <p style="display:none"><label><input name="bot-field"></label></p>
+
+      <div class="dfs-field">
+        <label>Full name *</label>
+        <input type="text" name="full_name" required>
+      </div>
+
+      <div class="dfs-field">
+        <label>Email *</label>
+        <input type="email" name="email" required>
+      </div>
+
+      <div class="dfs-field">
+        <label>Phone *</label>
+        <input type="tel" name="phone" required>
+      </div>
+
+      <div class="dfs-field">
+        <label>Loan type</label>
+        <input type="text" name="loan_type">
+      </div>
+
+      <div class="dfs-field">
+        <label>Approximate amount</label>
+        <input type="text" name="loan_amount">
+      </div>
+
+      <div class="dfs-field">
+        <label>Additional questions</label>
+        <input type="text" name="notes">
+      </div>
+
+      <button type="submit" class="dfs-form-submit">Send Enquiry</button>
+
+      <p class="dfs-form-note">
+        We respond within 24 hours. No obligation.<br>
+        Credit Representative Number 532405 of Beagle Pty Ltd (Australian Credit Licence No. 391237)
+      </p>
+      <p class="dfs-form-note">
+        The information on this page is general in nature and does not constitute financial or credit advice.
+      </p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== CLOSING CTA BAND (LOCKED) ===== -->
+<section class="closing-cta">
+  <div class="closing-cta-inner">
+    <div class="closing-cta-eyebrow">Ready to Move Forward</div>
+    <h2>Talk to a Broker About Refinancing</h2>
+    <div class="closing-cta-buttons">
+      <button class="btn-white-solid" onclick="document.querySelector('.form-section').scrollIntoView({behavior: 'smooth'})">Book Free Call</button>
+      <a href="https://wa.me/61419891983?text=Hi%20DFS,%20I%27m%20interested%20in%20refinancing%20my%20home%20loan" class="btn-whatsapp">Chat on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER INJECTED BY LOADER -->
+<script src="https://corryc.github.io/dfs-assets/dfs-footer-loader.js"></script>
+
+<!-- CALCULATOR (engine + ui, generated from calc/) -->
+<script>
+/*
+ * DFS calculator engine. Pure functions, no DOM, no network.
+ * One source file. build_pages.py inlines it into every calculator page,
+ * and calc/tests/ runs the same file under Node.
+ *
+ * Conventions
+ *  - Money is in dollars as plain numbers. Rates are annual percentages (6 means 6%).
+ *  - Interest accrues per period at annualRate / periodsPerYear (the common lender method).
+ *  - Repayments are paid at the end of each period. Results are estimates only.
+ *  - Nothing here rounds. The UI rounds for display.
+ */
+(function (root, factory) {
+  if (typeof module === 'object' && module.exports) module.exports = factory();
+  else root.DFSCalc = factory();
+})(typeof self !== 'undefined' ? self : this, function () {
+  'use strict';
+
+  var FREQ = { monthly: 12, fortnightly: 26, weekly: 52 };
+  var EPS = 0.005; // half a cent: treat a balance below this as paid off
+  var MAX_YEARS = 100; // simulation guard
+
+  function isNum(x) { return typeof x === 'number' && isFinite(x); }
+
+  function check(rules, input) {
+    var errors = [];
+    Object.keys(rules).forEach(function (k) {
+      var r = rules[k];
+      var v = input[k];
+      if (!isNum(v)) { errors.push(r.label + ' needs a number.'); return; }
+      if (v < r.min) errors.push(r.label + ' must be at least ' + r.min + '.');
+      if (v > r.max) errors.push(r.label + ' must be at most ' + r.max + '.');
+    });
+    return errors;
+  }
+
+  var R = {
+    amount: { label: 'Loan amount', min: 1000, max: 50000000 },
+    rate: { label: 'Interest rate', min: 0, max: 30 },
+    years: { label: 'Loan term', min: 1, max: 40 }
+  };
+
+  /* ---------- core maths ---------- */
+
+  // Principal and interest repayment per period for a fully amortising loan.
+  function pmt(principal, ratePct, years, ppy) {
+    var n = Math.round(years * ppy);
+    if (n <= 0) return principal;
+    var r = ratePct / 100 / ppy;
+    if (r === 0) return principal / n;
+    return (principal * r) / (1 - Math.pow(1 + r, -n));
+  }
+
+  // Interest only repayment per period.
+  function ioPmt(principal, ratePct, ppy) {
+    return (principal * ratePct) / 100 / ppy;
+  }
+
+  /*
+   * Period by period simulation.
+   *  payment    base repayment per period
+   *  extra      added to every period
+   *  lump       one-off payment at the start
+   *  offset     starting offset balance, offsetAdd added at the end of each period
+   * Interest is charged on (balance - offset). Offset cannot exceed the balance.
+   */
+  function simulate(o) {
+    var ppy = o.ppy;
+    var r = o.ratePct / 100 / ppy;
+    var maxP = o.maxPeriods || MAX_YEARS * ppy;
+    var bal = Math.max(0, o.principal - (o.lump || 0));
+    var paid = Math.min(o.principal, o.lump || 0);
+    var off = o.offset || 0;
+    var offAdd = o.offsetAdd || 0;
+    var pay = (o.payment || 0) + (o.extra || 0);
+    var n = 0, interest = 0, peak = bal;
+    var series = o.series ? [bal] : null;
+    while (bal > EPS && n < maxP) {
+      var eff = Math.max(0, bal - Math.min(off, bal));
+      var i = eff * r;
+      var p = pay;
+      if (p >= bal + i) { p = bal + i; bal = 0; }
+      else { bal = bal + i - p; }
+      interest += i;
+      paid += p;
+      n++;
+      off += offAdd;
+      if (bal > peak) peak = bal;
+      if (series) series.push(bal);
+      if (bal > o.principal * 5) break; // repayment too small to ever clear the loan
+    }
+    return { periods: n, interest: interest, paid: paid, balance: bal, cleared: bal <= EPS, series: series };
+  }
+
+  /* ---------- 1. Repayment calculator and rate stress test ---------- */
+
+  function repayment(inp) {
+    var errors = check({ amount: R.amount, rate: R.rate, years: R.years }, { amount: inp.amount, rate: inp.rate, years: inp.years });
+    var ppy = FREQ[inp.freq];
+    if (!ppy) errors.push('Choose a repayment frequency.');
+    if (inp.type !== 'pi' && inp.type !== 'io') errors.push('Choose principal and interest or interest only.');
+    if (errors.length) return { ok: false, errors: errors };
+
+    var n = Math.round(inp.years * ppy);
+    var payment, totalPaid, totalInterest;
+    if (inp.type === 'io') {
+      payment = ioPmt(inp.amount, inp.rate, ppy);
+      totalInterest = payment * n;
+      totalPaid = totalInterest; // principal is still owing at the end of the interest only term
+    } else {
+      payment = pmt(inp.amount, inp.rate, inp.years, ppy);
+      totalPaid = payment * n;
+      totalInterest = totalPaid - inp.amount;
+    }
+    var monthly = inp.type === 'io' ? ioPmt(inp.amount, inp.rate, 12) : pmt(inp.amount, inp.rate, inp.years, 12);
+    return {
+      ok: true, errors: [], ppy: ppy, periods: n, payment: payment, monthly: monthly,
+      totalPaid: totalPaid, totalInterest: totalInterest,
+      principalShare: inp.type === 'io' ? 0 : inp.amount / totalPaid,
+      balanceAtEnd: inp.type === 'io' ? inp.amount : 0
+    };
+  }
+
+  // Repayment at the same rate plus each bump, same loan, same term, from the start.
+  function stressTest(inp, bumps) {
+    bumps = bumps || [0, 1, 2, 3];
+    var base = repayment(inp);
+    if (!base.ok) return base;
+    var rows = bumps.map(function (b) {
+      var r = repayment({ amount: inp.amount, rate: inp.rate + b, years: inp.years, freq: inp.freq, type: inp.type });
+      return {
+        bump: b, ratePct: inp.rate + b, ok: r.ok,
+        payment: r.ok ? r.payment : null,
+        monthly: r.ok ? r.monthly : null,
+        change: r.ok ? r.payment - base.payment : null,
+        changePct: r.ok && base.payment > 0 ? (r.payment / base.payment - 1) * 100 : null
+      };
+    });
+    return { ok: true, errors: [], base: base, rows: rows };
+  }
+
+  /* ---------- 2. Extra repayments and term reducer (monthly) ---------- */
+
+  function extraRepayments(inp) {
+    var rules = { amount: R.amount, rate: R.rate, years: R.years,
+      extra: { label: 'Extra repayment', min: 0, max: 10000000 },
+      lump: { label: 'One-off lump sum', min: 0, max: 50000000 } };
+    var errors = check(rules, inp);
+    if (!errors.length && inp.lump >= inp.amount) errors.push('The one-off lump sum is at least the loan amount, so the loan is already cleared.');
+    if (errors.length) return { ok: false, errors: errors };
+
+    var ppy = 12;
+    var pay = pmt(inp.amount, inp.rate, inp.years, ppy);
+    var base = simulate({ principal: inp.amount, ratePct: inp.rate, ppy: ppy, payment: pay });
+    var withX = simulate({ principal: inp.amount, ratePct: inp.rate, ppy: ppy, payment: pay, extra: inp.extra, lump: inp.lump });
+    return {
+      ok: true, errors: [], payment: pay, newPayment: pay + inp.extra,
+      base: base, withExtra: withX,
+      periodsSaved: base.periods - withX.periods,
+      interestSaved: base.interest - withX.interest,
+      baseTotalPaid: base.paid, newTotalPaid: withX.paid
+    };
+  }
+
+  // Extra per month needed to clear the loan in targetYears. Exact: the repayment for the shorter term minus the current one.
+  function extraForTarget(inp) {
+    var errors = check({ amount: R.amount, rate: R.rate, years: R.years, target: { label: 'Target term', min: 1, max: 40 } },
+      { amount: inp.amount, rate: inp.rate, years: inp.years, target: inp.targetYears });
+    if (!errors.length && inp.targetYears >= inp.years) errors.push('The target term must be shorter than the current term.');
+    if (errors.length) return { ok: false, errors: errors };
+    var cur = pmt(inp.amount, inp.rate, inp.years, 12);
+    var need = pmt(inp.amount, inp.rate, inp.targetYears, 12);
+    var curInt = cur * Math.round(inp.years * 12) - inp.amount;
+    var newInt = need * Math.round(inp.targetYears * 12) - inp.amount;
+    return { ok: true, errors: [], currentPayment: cur, requiredPayment: need, extraPerMonth: need - cur, interestSaved: curInt - newInt };
+  }
+
+  /* ---------- 3. Offset account benefit (monthly) ---------- */
+
+  function offsetBenefit(inp) {
+    var rules = { amount: R.amount, rate: R.rate, years: R.years,
+      offset: { label: 'Offset balance', min: 0, max: 50000000 },
+      offsetAdd: { label: 'Monthly offset top-up', min: 0, max: 10000000 } };
+    var errors = check(rules, inp);
+    if (errors.length) return { ok: false, errors: errors };
+    var ppy = 12;
+    var pay = pmt(inp.amount, inp.rate, inp.years, ppy);
+    var base = simulate({ principal: inp.amount, ratePct: inp.rate, ppy: ppy, payment: pay });
+    var withO = simulate({ principal: inp.amount, ratePct: inp.rate, ppy: ppy, payment: pay, offset: inp.offset, offsetAdd: inp.offsetAdd });
+    // First-year saving, useful when the offset balance is static.
+    var firstYearBase = simulate({ principal: inp.amount, ratePct: inp.rate, ppy: ppy, payment: pay, maxPeriods: 12 });
+    var firstYearOff = simulate({ principal: inp.amount, ratePct: inp.rate, ppy: ppy, payment: pay, offset: inp.offset, offsetAdd: inp.offsetAdd, maxPeriods: 12 });
+    return {
+      ok: true, errors: [], payment: pay, base: base, withOffset: withO,
+      periodsSaved: base.periods - withO.periods,
+      interestSaved: base.interest - withO.interest,
+      firstYearSaved: firstYearBase.interest - firstYearOff.interest,
+      offsetExceedsLoan: inp.offset > inp.amount,
+      // Interest avoided in year one as a share of that year's interest, a plain-language "effective" benefit.
+      firstYearSavedPct: firstYearBase.interest > 0 ? (firstYearBase.interest - firstYearOff.interest) / firstYearBase.interest * 100 : 0
+    };
+  }
+
+  /* ---------- 4. Refinance savings (monthly) ---------- */
+
+  function refinance(inp) {
+    var rules = {
+      balance: { label: 'Loan balance', min: 1000, max: 50000000 },
+      currentRate: R.rate, newRate: R.rate,
+      remainingYears: R.years, newYears: R.years,
+      costs: { label: 'Switching costs', min: 0, max: 1000000 },
+      cashback: { label: 'Cashback', min: 0, max: 1000000 }
+    };
+    var errors = check(rules, inp);
+    if (errors.length) return { ok: false, errors: errors };
+    var ppy = 12;
+    var curPay = pmt(inp.balance, inp.currentRate, inp.remainingYears, ppy);
+    var newPay = pmt(inp.balance, inp.newRate, inp.newYears, ppy);
+    var curN = Math.round(inp.remainingYears * ppy), newN = Math.round(inp.newYears * ppy);
+    var curTotal = curPay * curN, newTotal = newPay * newN;
+    var curInt = curTotal - inp.balance, newInt = newTotal - inp.balance;
+    var upfront = inp.costs - inp.cashback; // net cost paid now, negative means net cash in
+    var monthlySaving = curPay - newPay;
+    var breakEven = null;
+    if (upfront <= 0) breakEven = 0;
+    else if (monthlySaving > 0) breakEven = upfront / monthlySaving;
+    var totalSaving = curTotal - (newTotal + upfront);
+    var longerTerm = newN > curN;
+    return {
+      ok: true, errors: [], currentPayment: curPay, newPayment: newPay, monthlySaving: monthlySaving,
+      currentInterest: curInt, newInterest: newInt, interestDifference: curInt - newInt,
+      upfrontNet: upfront, breakEvenMonths: breakEven, totalSaving: totalSaving,
+      longerTerm: longerTerm,
+      // true when the new loan only looks cheaper because it runs longer than the old one
+      cheaperOnlyByLongerTerm: longerTerm && monthlySaving > 0 && newInt > curInt
+    };
+  }
+
+  /* ---------- 5. Interest only vs principal and interest (monthly) ---------- */
+
+  function interestOnlyVsPI(inp) {
+    var rules = { amount: R.amount, rate: R.rate, ioRate: R.rate, years: R.years, ioYears: { label: 'Interest only period', min: 1, max: 10 } };
+    var errors = check(rules, inp);
+    if (!errors.length && inp.ioYears >= inp.years) errors.push('The interest only period must be shorter than the loan term.');
+    if (errors.length) return { ok: false, errors: errors };
+    var ppy = 12;
+    var N = Math.round(inp.years * ppy), nIO = Math.round(inp.ioYears * ppy);
+    var piPay = pmt(inp.amount, inp.rate, inp.years, ppy);
+    var piTotal = piPay * N, piInt = piTotal - inp.amount;
+    var ioPay = ioPmt(inp.amount, inp.ioRate, ppy);
+    var afterYears = inp.years - inp.ioYears;
+    var afterPay = pmt(inp.amount, inp.rate, afterYears, ppy); // loan reverts to P&I at the P&I rate, same balance, shorter term
+    var ioTotal = ioPay * nIO + afterPay * (N - nIO);
+    var ioInt = ioTotal - inp.amount;
+    return {
+      ok: true, errors: [], piPayment: piPay, ioPayment: ioPay, afterPayment: afterPay,
+      paymentJump: afterPay - ioPay, paymentJumpVsPI: afterPay - piPay,
+      piTotalInterest: piInt, ioTotalInterest: ioInt, extraInterest: ioInt - piInt,
+      ioMonthlyDifference: piPay - ioPay,
+      balanceAtReversion: inp.amount, // no principal repaid during the interest only period
+      afterYears: afterYears
+    };
+  }
+
+  /* ---------- 6. Deposit savings goal (monthly) ---------- */
+
+  // Savings earn interest at annualRate/12, deposits land at the end of each month.
+  function fv(start, monthly, ratePct, n) {
+    var i = ratePct / 100 / 12;
+    if (i === 0) return start + monthly * n;
+    var g = Math.pow(1 + i, n);
+    return start * g + monthly * ((g - 1) / i);
+  }
+
+  function depositGoal(inp) {
+    var rules = {
+      price: { label: 'Property price', min: 10000, max: 100000000 },
+      depositPct: { label: 'Deposit percentage', min: 1, max: 100 },
+      saved: { label: 'Savings so far', min: 0, max: 100000000 },
+      rate: { label: 'Savings interest rate', min: 0, max: 20 }
+    };
+    var errors = check(rules, inp);
+    if (inp.mode === 'monthly') {
+      errors = errors.concat(check({ months: { label: 'Months to save', min: 1, max: 600 } }, { months: inp.months }));
+    } else if (inp.mode === 'time') {
+      errors = errors.concat(check({ monthly: { label: 'Monthly saving', min: 0, max: 100000000 } }, { monthly: inp.monthly }));
+    } else errors.push('Choose a saving mode.');
+    if (errors.length) return { ok: false, errors: errors };
+
+    var goal = inp.price * inp.depositPct / 100;
+    var i = inp.rate / 100 / 12;
+    var out = { ok: true, errors: [], goal: goal, loanNeeded: inp.price - goal, mode: inp.mode };
+
+    if (inp.mode === 'time') {
+      if (inp.saved >= goal) { out.months = 0; out.reached = true; out.interestEarned = 0; out.totalContributed = 0; return out; }
+      if (inp.monthly <= 0 && i === 0) { out.reached = false; out.months = null; return out; }
+      if (inp.monthly <= 0 && i > 0) {
+        // growth from interest alone
+        out.months = Math.ceil(Math.log(goal / inp.saved) / Math.log(1 + i) - 1e-9);
+        if (!isFinite(out.months) || inp.saved <= 0) { out.reached = false; out.months = null; return out; }
+      } else {
+        var n = i === 0 ? (goal - inp.saved) / inp.monthly
+          : Math.log((goal * i + inp.monthly) / (inp.saved * i + inp.monthly)) / Math.log(1 + i);
+        out.months = Math.ceil(n - 1e-9);
+      }
+      if (out.months > 1200) { out.reached = false; out.months = null; return out; }
+      out.reached = true;
+      out.totalContributed = inp.monthly * out.months;
+      out.finalBalance = fv(inp.saved, inp.monthly, inp.rate, out.months);
+      out.interestEarned = out.finalBalance - inp.saved - out.totalContributed;
+      return out;
+    }
+
+    // mode === 'monthly': saving needed each month to hit the goal in inp.months
+    var nM = Math.round(inp.months);
+    if (inp.saved >= goal) { out.monthlyNeeded = 0; out.reached = true; return out; }
+    var g = Math.pow(1 + i, nM);
+    var need = i === 0 ? (goal - inp.saved) / nM : (goal - inp.saved * g) * i / (g - 1);
+    out.monthlyNeeded = Math.max(0, need);
+    out.totalContributed = out.monthlyNeeded * nM;
+    out.finalBalance = fv(inp.saved, out.monthlyNeeded, inp.rate, nM);
+    out.interestEarned = out.finalBalance - inp.saved - out.totalContributed;
+    out.reached = true;
+    return out;
+  }
+
+  /* ---------- helpers for display ---------- */
+
+  function splitPeriods(periods, ppy) {
+    var months = ppy === 12 ? periods : Math.round(periods / ppy * 12);
+    return { years: Math.floor(months / 12), months: months % 12, totalMonths: months };
+  }
+
+  return {
+    FREQ: FREQ, pmt: pmt, ioPmt: ioPmt, simulate: simulate, fv: fv, splitPeriods: splitPeriods,
+    repayment: repayment, stressTest: stressTest, extraRepayments: extraRepayments, extraForTarget: extraForTarget,
+    offsetBenefit: offsetBenefit, refinance: refinance, interestOnlyVsPI: interestOnlyVsPI, depositGoal: depositGoal
+  };
+});
+
+/*
+ * DFS calculator UI. Mounts into <div class="dfs-calc" data-calc="ID" data-preset='{"amount":1000000}'>.
+ * Needs DFSCalc (engine.js) loaded first. No network calls. Nothing the visitor types leaves the page
+ * unless they press the enquiry button and submit the form themselves.
+ */
+(function () {
+  'use strict';
+  var C = window.DFSCalc;
+  if (!C) return;
+
+  var AUD0 = new Intl.NumberFormat('en-AU', { style: 'currency', currency: 'AUD', maximumFractionDigits: 0 });
+  var AUD2 = new Intl.NumberFormat('en-AU', { style: 'currency', currency: 'AUD', minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var NUM1 = new Intl.NumberFormat('en-AU', { maximumFractionDigits: 1 });
+  var NUM2 = new Intl.NumberFormat('en-AU', { maximumFractionDigits: 2 });
+  var INT = new Intl.NumberFormat('en-AU', { maximumFractionDigits: 0 });
+
+  function money(x) { return AUD0.format(Math.round(x)); }
+  function money2(x) { return AUD2.format(x); }
+  function pct(x) { return NUM2.format(x) + '%'; }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+
+  // Accepts "$1,000,000", "1 000 000", "6.25%", "1m" is not accepted on purpose. Returns NaN when unusable.
+  function parseNum(s) {
+    if (typeof s === 'number') return s;
+    var t = String(s == null ? '' : s).replace(/[\s,$%]/g, '');
+    if (t === '' || !/^-?\d*\.?\d+$/.test(t)) return NaN;
+    return parseFloat(t);
+  }
+
+  function lengthText(periods, ppy) {
+    var p = C.splitPeriods(periods, ppy);
+    var parts = [];
+    if (p.years) parts.push(p.years + (p.years === 1 ? ' year' : ' years'));
+    if (p.months || !p.years) parts.push(p.months + (p.months === 1 ? ' month' : ' months'));
+    return parts.join(' ');
+  }
+
+  function monthsText(totalMonths) {
+    return lengthText(totalMonths, 12);
+  }
+
+  /* ---------- field helpers ---------- */
+  var F = {
+    amount: { key: 'amount', label: 'Loan amount', kind: 'money', def: 600000 },
+    rate: { key: 'rate', label: 'Interest rate (% a year)', kind: 'pct', def: 6, step: '0.01' },
+    years: { key: 'years', label: 'Loan term (years)', kind: 'num', def: 30 }
+  };
+  function fld(base, over) { var o = {}; Object.keys(base).forEach(function (k) { o[k] = base[k]; }); Object.keys(over || {}).forEach(function (k) { o[k] = over[k]; }); return o; }
+
+  var DISCLAIMER = 'Estimates only. Results depend on the figures you enter and on how your lender calculates interest and repayments. They do not include fees, rate changes or lender policy, and are not credit advice or a quote.';
+
+  /* ---------- the six calculators ---------- */
+  var CALCS = {};
+
+  CALCS.repayment = {
+    name: 'Mortgage repayment calculator',
+    fields: [
+      fld(F.amount, { def: 750000 }), F.rate, F.years,
+      { key: 'freq', label: 'Repayment frequency', kind: 'select', def: 'monthly', options: [['monthly', 'Monthly'], ['fortnightly', 'Fortnightly'], ['weekly', 'Weekly']] },
+      { key: 'type', label: 'Repayment type', kind: 'select', def: 'pi', options: [['pi', 'Principal and interest'], ['io', 'Interest only']] }
+    ],
+    run: function (v) { return C.repayment(v); },
+    render: function (r, v) {
+      var per = { monthly: 'month', fortnightly: 'fortnight', weekly: 'week' }[v.freq];
+      var html = hero('Estimated repayment per ' + per, money2(r.payment));
+      html += rows([
+        v.freq !== 'monthly' ? ['Monthly equivalent', money2(r.monthly)] : null,
+        ['Total interest over the term', money(r.totalInterest)],
+        ['Total repaid', money(r.totalPaid)],
+        v.type === 'io' ? ['Balance still owing at end of term', money(r.balanceAtEnd)] : ['Share of repayments that is principal', NUM1.format(r.principalShare * 100) + '%']
+      ]);
+      var s = C.stressTest(v);
+      if (s.ok) {
+        html += '<h3 class="dfs-calc-sub">Rate rise check</h3><p class="dfs-calc-note">Repayment if the rate were higher from day one, same loan and term.</p><table class="dfs-calc-table"><thead><tr><th>Rate</th><th>Repayment</th><th>Change</th></tr></thead><tbody>';
+        s.rows.forEach(function (x) {
+          if (!x.ok) { html += '<tr><td>' + pct(x.ratePct) + '</td><td colspan="2">Outside the calculator range</td></tr>'; return; }
+          html += '<tr><td>' + pct(x.ratePct) + (x.bump ? ' (+' + x.bump + ')' : ' (now)') + '</td><td>' + money(x.payment) + '</td><td>' + (x.bump ? '+' + money(x.change) + ' (+' + NUM1.format(x.changePct) + '%)' : '-') + '</td></tr>';
+        });
+        html += '</tbody></table>';
+      }
+      return html;
+    },
+    summary: function (r, v) {
+      return 'Repayment calculator: ' + money(v.amount) + ' at ' + pct(v.rate) + ' over ' + v.years + ' years, ' + v.freq + ', ' + (v.type === 'io' ? 'interest only' : 'principal and interest') + '. Estimated repayment ' + money2(r.payment) + '.';
+    },
+    loanType: function (v) { return 'Home loan'; },
+    loanAmount: function (v) { return v.amount; }
+  };
+
+  CALCS.extra = {
+    name: 'Extra repayments calculator',
+    fields: [
+      fld(F.amount, { label: 'Current loan balance' }), F.rate,
+      fld(F.years, { label: 'Years remaining on the loan' }),
+      { key: 'extra', label: 'Extra repayment each month', kind: 'money', def: 500 },
+      { key: 'lump', label: 'One-off lump sum paid now', kind: 'money', def: 0 },
+      { key: 'targetYears', label: 'Optional: target years until the loan ends', kind: 'num', def: 20, optional: true }
+    ],
+    run: function (v) {
+      var r = C.extraRepayments(v);
+      if (!r.ok) return r;
+      if (isFinite(v.targetYears)) r.target = C.extraForTarget({ amount: v.amount, rate: v.rate, years: v.years, targetYears: v.targetYears });
+      return r;
+    },
+    render: function (r, v) {
+      var html = hero('Estimated interest saved', money(r.interestSaved));
+      html += rows([
+        ['Time taken off the loan', monthsText(r.periodsSaved)],
+        ['New loan length', lengthText(r.withExtra.periods, 12)],
+        ['Required repayment now', money2(r.payment) + ' a month'],
+        ['Repayment including extra', money2(r.newPayment) + ' a month'],
+        ['Total interest, no extra', money(r.base.interest)],
+        ['Total interest, with extra', money(r.withExtra.interest)]
+      ]);
+      if (r.target) {
+        html += '<h3 class="dfs-calc-sub">Extra needed for your target</h3>';
+        if (r.target.ok) {
+          html += rows([
+            ['Extra each month to finish in ' + v.targetYears + ' years', money2(r.target.extraPerMonth)],
+            ['Interest that could be saved', money(r.target.interestSaved)]
+          ]);
+        } else html += '<p class="dfs-calc-note">' + esc(r.target.errors[0]) + '</p>';
+      }
+      return html;
+    },
+    summary: function (r, v) { return 'Extra repayments calculator: ' + money(v.amount) + ' at ' + pct(v.rate) + ', ' + v.years + ' years remaining, extra ' + money(v.extra) + ' a month and lump sum ' + money(v.lump) + '. Estimated interest saved ' + money(r.interestSaved) + ', time saved ' + monthsText(r.periodsSaved) + '.'; },
+    loanType: function () { return 'Home loan'; },
+    loanAmount: function (v) { return v.amount; }
+  };
+
+  CALCS.offset = {
+    name: 'Offset account calculator',
+    fields: [
+      fld(F.amount, { label: 'Loan balance' }), F.rate,
+      fld(F.years, { label: 'Years remaining on the loan' }),
+      { key: 'offset', label: 'Offset account balance', kind: 'money', def: 50000 },
+      { key: 'offsetAdd', label: 'Added to the offset each month', kind: 'money', def: 0 }
+    ],
+    run: function (v) { return C.offsetBenefit(v); },
+    render: function (r, v) {
+      var html = hero('Estimated interest saved over the loan', money(r.interestSaved));
+      html += rows([
+        ['Interest saved in the first year', money(r.firstYearSaved)],
+        ['Time taken off the loan', monthsText(r.periodsSaved)],
+        ['New loan length', lengthText(r.withOffset.periods, 12)],
+        ['Total interest, no offset', money(r.base.interest)],
+        ['Total interest, with offset', money(r.withOffset.interest)]
+      ]);
+      if (r.offsetExceedsLoan) html += '<p class="dfs-calc-note">The offset balance is higher than the loan. Interest is only charged on a balance above zero, so the surplus has no extra effect.</p>';
+      html += '<p class="dfs-calc-note">Assumes the offset balance stays in the account and the repayment stays at the original required amount.</p>';
+      return html;
+    },
+    summary: function (r, v) { return 'Offset calculator: ' + money(v.amount) + ' at ' + pct(v.rate) + ', ' + v.years + ' years remaining, offset ' + money(v.offset) + '. Estimated interest saved ' + money(r.interestSaved) + ', time saved ' + monthsText(r.periodsSaved) + '.'; },
+    loanType: function () { return 'Home loan with offset'; },
+    loanAmount: function (v) { return v.amount; }
+  };
+
+  CALCS.refinance = {
+    name: 'Refinance calculator',
+    fields: [
+      { key: 'balance', label: 'Current loan balance', kind: 'money', def: 600000 },
+      { key: 'currentRate', label: 'Current rate (% a year)', kind: 'pct', def: 6.5 },
+      { key: 'remainingYears', label: 'Years remaining', kind: 'num', def: 25 },
+      { key: 'newRate', label: 'New rate (% a year)', kind: 'pct', def: 6 },
+      { key: 'newYears', label: 'New loan term (years)', kind: 'num', def: 25, followsKey: 'remainingYears' },
+      { key: 'costs', label: 'Switching costs (discharge, application, other)', kind: 'money', def: 1000 },
+      { key: 'cashback', label: 'Cashback offered', kind: 'money', def: 0 }
+    ],
+    run: function (v) { return C.refinance(v); },
+    render: function (r, v) {
+      var saving = r.monthlySaving;
+      var html = hero(saving >= 0 ? 'Estimated saving each month' : 'Estimated increase each month', money2(Math.abs(saving)));
+      var be;
+      if (r.breakEvenMonths === 0) be = 'Immediate, cashback covers the costs';
+      else if (r.breakEvenMonths === null) be = 'No break-even at these figures';
+      else be = NUM1.format(r.breakEvenMonths) + ' months (' + monthsText(Math.ceil(r.breakEvenMonths)) + ')';
+      html += rows([
+        ['Current repayment', money2(r.currentPayment) + ' a month'],
+        ['New repayment', money2(r.newPayment) + ' a month'],
+        ['Net upfront cost after cashback', money(r.upfrontNet)],
+        ['Time to recover the costs', be],
+        ['Total saving over the new term, after costs', money(r.totalSaving)],
+        ['Interest, current loan to the end', money(r.currentInterest)],
+        ['Interest, new loan to the end', money(r.newInterest)]
+      ]);
+      if (r.longerTerm) html += '<p class="dfs-calc-note">The new term is longer than the time left on your current loan. A longer term can lower repayments while increasing the total interest paid. Compare like for like.</p>';
+      if (r.cheaperOnlyByLongerTerm) html += '<p class="dfs-calc-note">At these figures the lower repayment comes from the longer term, not a cheaper loan. Total interest is higher.</p>';
+      if (saving <= 0) html += '<p class="dfs-calc-note">At these figures the new loan may not reduce your repayments.</p>';
+      return html;
+    },
+    summary: function (r, v) { return 'Refinance calculator: balance ' + money(v.balance) + ', current rate ' + pct(v.currentRate) + ', new rate ' + pct(v.newRate) + ', switching costs ' + money(v.costs) + '. Estimated monthly difference ' + money2(r.monthlySaving) + '.'; },
+    loanType: function () { return 'Refinance'; },
+    loanAmount: function (v) { return v.balance; }
+  };
+
+  CALCS.io = {
+    name: 'Interest only vs principal and interest calculator',
+    fields: [
+      fld(F.amount, { def: 800000 }),
+      { key: 'rate', label: 'Principal and interest rate (% a year)', kind: 'pct', def: 6 },
+      { key: 'ioRate', label: 'Interest only rate (% a year)', kind: 'pct', def: 6.3 },
+      fld(F.years, { label: 'Total loan term (years)' }),
+      { key: 'ioYears', label: 'Interest only period (years)', kind: 'num', def: 5 }
+    ],
+    run: function (v) { return C.interestOnlyVsPI(v); },
+    render: function (r, v) {
+      var html = hero('Extra interest paid by going interest only first', money(r.extraInterest));
+      html += '<table class="dfs-calc-table"><thead><tr><th></th><th>Principal and interest</th><th>Interest only first</th></tr></thead><tbody>' +
+        '<tr><td>First ' + v.ioYears + ' years, per month</td><td>' + money2(r.piPayment) + '</td><td>' + money2(r.ioPayment) + '</td></tr>' +
+        '<tr><td>Then, per month</td><td>' + money2(r.piPayment) + '</td><td>' + money2(r.afterPayment) + '</td></tr>' +
+        '<tr><td>Total interest</td><td>' + money(r.piTotalInterest) + '</td><td>' + money(r.ioTotalInterest) + '</td></tr>' +
+        '<tr><td>Balance after ' + v.ioYears + ' years</td><td>Lower, principal is being repaid</td><td>' + money(r.balanceAtReversion) + '</td></tr>' +
+        '</tbody></table>';
+      html += rows([
+        ['Repayment jump when interest only ends', money2(r.paymentJump) + ' a month'],
+        ['Repayment saved each month during interest only', money2(r.ioMonthlyDifference)]
+      ]);
+      html += '<p class="dfs-calc-note">When the interest only period ends, the full balance is repaid over the remaining ' + r.afterYears + ' years. Interest only rates are often different to principal and interest rates, so enter both from your own quote.</p>';
+      return html;
+    },
+    summary: function (r, v) { return 'Interest only vs P&I: ' + money(v.amount) + ', ' + v.years + ' year term, ' + v.ioYears + ' years interest only. Estimated extra interest ' + money(r.extraInterest) + '.'; },
+    loanType: function () { return 'Investment or interest only loan'; },
+    loanAmount: function (v) { return v.amount; }
+  };
+
+  CALCS.deposit = {
+    name: 'Deposit savings goal calculator',
+    fields: [
+      { key: 'mode', label: 'What do you want to work out?', kind: 'select', def: 'time', options: [['time', 'How long to reach my deposit'], ['monthly', 'How much to save each month']] },
+      { key: 'price', label: 'Property price', kind: 'money', def: 800000 },
+      { key: 'depositPct', label: 'Deposit (% of price)', kind: 'pct', def: 20 },
+      { key: 'saved', label: 'Saved so far', kind: 'money', def: 30000 },
+      { key: 'monthly', label: 'You can save each month', kind: 'money', def: 2500, showWhen: { mode: 'time' } },
+      { key: 'months', label: 'Months until you want to buy', kind: 'num', def: 48, showWhen: { mode: 'monthly' } },
+      { key: 'rate', label: 'Savings interest rate (% a year)', kind: 'pct', def: 4 }
+    ],
+    run: function (v) { return C.depositGoal(v); },
+    render: function (r, v) {
+      var html;
+      if (v.mode === 'time') {
+        if (r.reached === false) return '<p class="dfs-calc-note">At these figures the deposit target is not reached. Try a higher monthly amount.</p>';
+        if (r.months === 0) return hero('Deposit target', 'Already reached') + rows([['Deposit needed', money(r.goal)]]);
+        var d = new Date(); d.setMonth(d.getMonth() + r.months);
+        html = hero('Estimated time to reach your deposit', lengthText(r.months, 12));
+        html += rows([
+          ['Deposit needed', money(r.goal)],
+          ['Around', d.toLocaleDateString('en-AU', { month: 'long', year: 'numeric' })],
+          ['Total you add', money(r.totalContributed)],
+          ['Interest earned', money(r.interestEarned)],
+          ['Loan amount needed', money(r.loanNeeded)]
+        ]);
+      } else {
+        if (r.monthlyNeeded === 0) return hero('Deposit target', 'Already reached') + rows([['Deposit needed', money(r.goal)]]);
+        html = hero('Estimated amount to save each month', money2(r.monthlyNeeded));
+        html += rows([
+          ['Deposit needed', money(r.goal)],
+          ['Total you add', money(r.totalContributed)],
+          ['Interest earned', money(r.interestEarned)],
+          ['Loan amount needed', money(r.loanNeeded)]
+        ]);
+      }
+      html += '<p class="dfs-calc-note">Deposit only. This does not include stamp duty, legal costs, lender fees or other costs of buying. Interest earned is shown before tax.</p>';
+      return html;
+    },
+    summary: function (r, v) { return 'Deposit goal: property ' + money(v.price) + ', deposit ' + pct(v.depositPct) + ' (' + money(r.goal) + '), saved ' + money(v.saved) + '.'; },
+    loanType: function () { return 'First home buyer or purchase'; },
+    loanAmount: function (v) { return v.price * (1 - v.depositPct / 100); }
+  };
+
+  /* ---------- rendering pieces ---------- */
+  function hero(label, value) {
+    return '<div class="dfs-calc-hero"><div class="dfs-calc-hero-label">' + esc(label) + '</div><div class="dfs-calc-hero-value">' + esc(value) + '</div></div>';
+  }
+  function rows(list) {
+    var h = '<dl class="dfs-calc-rows">';
+    list.forEach(function (x) { if (x) h += '<div><dt>' + esc(x[0]) + '</dt><dd>' + esc(x[1]) + '</dd></div>'; });
+    return h + '</dl>';
+  }
+
+  /* ---------- mount ---------- */
+  var uid = 0;
+  function mount(el) {
+    var id = el.getAttribute('data-calc');
+    var def = CALCS[id];
+    if (!def) return;
+    var preset = {};
+    try { preset = JSON.parse(el.getAttribute('data-preset') || '{}'); } catch (e) { preset = {}; }
+    var n = ++uid;
+    var touched = {};
+
+    var inputsHtml = def.fields.map(function (f) {
+      var val = preset[f.key] !== undefined ? preset[f.key] : f.def;
+      var fid = 'dc' + n + '-' + f.key;
+      var wrap = '<div class="dfs-calc-field" data-field="' + f.key + '">';
+      wrap += '<label for="' + fid + '">' + esc(f.label) + '</label>';
+      if (f.kind === 'select') {
+        wrap += '<select id="' + fid + '" data-key="' + f.key + '">' + f.options.map(function (o) {
+          return '<option value="' + o[0] + '"' + (o[0] === val ? ' selected' : '') + '>' + esc(o[1]) + '</option>';
+        }).join('') + '</select>';
+      } else {
+        var shown = f.kind === 'money' ? INT.format(val) : String(val);
+        wrap += '<div class="dfs-calc-input">' + (f.kind === 'money' ? '<span class="dfs-calc-unit">$</span>' : '') +
+          '<input id="' + fid + '" data-key="' + f.key + '" data-kind="' + f.kind + '" type="text" inputmode="decimal" autocomplete="off" value="' + esc(shown) + '">' +
+          (f.kind === 'pct' ? '<span class="dfs-calc-unit dfs-calc-unit-end">%</span>' : '') + '</div>';
+      }
+      return wrap + '</div>';
+    }).join('');
+
+    el.innerHTML =
+      '<div class="dfs-calc-grid">' +
+      '<div class="dfs-calc-inputs"><h2 class="dfs-calc-title">Your figures</h2>' + inputsHtml +
+      '<p class="dfs-calc-note">Example figures and rates are shown for illustration only. They are not an offer or a current rate. Replace them with your own.</p></div>' +
+      '<div class="dfs-calc-results" aria-live="polite"><h2 class="dfs-calc-title">Your estimate</h2><div class="dfs-calc-out"></div>' +
+      '<button type="button" class="dfs-calc-cta">Talk to a broker about these figures</button>' +
+      '<p class="dfs-calc-disclaimer">' + esc(DISCLAIMER) + '</p></div></div>';
+
+    var out = el.querySelector('.dfs-calc-out');
+    var cta = el.querySelector('.dfs-calc-cta');
+    var last = null;
+
+    function read() {
+      var v = {};
+      def.fields.forEach(function (f) {
+        var inp = el.querySelector('[data-key="' + f.key + '"]');
+        v[f.key] = f.kind === 'select' ? inp.value : parseNum(inp.value);
+      });
+      return v;
+    }
+
+    function visibility(v) {
+      def.fields.forEach(function (f) {
+        if (!f.showWhen) return;
+        var show = Object.keys(f.showWhen).every(function (k) { return v[k] === f.showWhen[k]; });
+        el.querySelector('[data-field="' + f.key + '"]').style.display = show ? '' : 'none';
+      });
+    }
+
+    function calc() {
+      var v = read();
+      // The refinance new term mirrors the remaining term until the visitor edits it.
+      def.fields.forEach(function (f) {
+        if (f.followsKey && !touched[f.key]) {
+          var src = el.querySelector('[data-key="' + f.followsKey + '"]').value;
+          el.querySelector('[data-key="' + f.key + '"]').value = src;
+          v[f.key] = parseNum(src);
+        }
+      });
+      visibility(v);
+      // Optional blank fields are passed through as NaN and dropped.
+      var run = {};
+      def.fields.forEach(function (f) {
+        if (f.showWhen && !Object.keys(f.showWhen).every(function (k) { return v[k] === f.showWhen[k]; })) return;
+        run[f.key] = v[f.key];
+      });
+      var r = def.run(run);
+      if (!r.ok) {
+        last = null;
+        out.innerHTML = '<div class="dfs-calc-error" role="alert">' + r.errors.map(function (e) { return '<p>' + esc(e) + '</p>'; }).join('') + '</div>';
+        cta.style.display = 'none';
+        return;
+      }
+      last = { r: r, v: run };
+      out.innerHTML = def.render(r, run);
+      cta.style.display = '';
+    }
+
+    el.addEventListener('input', function (e) {
+      var t = e.target;
+      var key = t && t.getAttribute ? t.getAttribute('data-key') : null;
+      // A follower field (new term) stops mirroring its source once the visitor edits it directly.
+      if (key && def.fields.some(function (f) { return f.key === key && f.followsKey; })) touched[key] = true;
+      calc();
+    });
+    el.addEventListener('change', calc);
+    el.addEventListener('focusout', function (e) {
+      var t = e.target;
+      if (t && t.getAttribute && t.getAttribute('data-kind') === 'money') {
+        var n2 = parseNum(t.value);
+        if (isFinite(n2) && n2 >= 0) t.value = INT.format(n2);
+      }
+    });
+
+    cta.addEventListener('click', function () {
+      if (!last) return;
+      var form = document.querySelector('.form-section form');
+      if (!form) return;
+      var set = function (name, value) { var i = form.querySelector('[name="' + name + '"]'); if (i) i.value = value; };
+      set('loan_type', def.loanType(last.v));
+      set('loan_amount', money(def.loanAmount(last.v)));
+      set('notes', def.summary(last.r, last.v));
+      var sec = document.querySelector('.form-section');
+      if (sec && sec.scrollIntoView) sec.scrollIntoView({ behavior: 'smooth' });
+    });
+
+    calc();
+  }
+
+  function init() {
+    var list = document.querySelectorAll('.dfs-calc[data-calc]');
+    for (var i = 0; i < list.length; i++) mount(list[i]);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+
+  window.DFSCalcUI = { parseNum: parseNum, CALCS: CALCS };
+})();
+
+</script>
+
+<!-- FAQ ACCORDION FUNCTIONALITY -->
+<script>
+document.querySelectorAll('.faq-question').forEach(button => {
+  button.addEventListener('click', function() {
+    const item = this.closest('.faq-item');
+    item.classList.toggle('open');
+  });
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,96 @@
+{
+  "slug": "refinance-calculator",
+  "title": "Refinance Calculator | Home Loan Savings | DFS",
+  "meta": "Compare your current home loan with a new one. See an estimated monthly saving, switching costs and how long it could take to break even. Free calculator.",
+  "headline": "Refinance Calculator",
+  "category": "Refinance Calculator",
+  "h1": "<span class=\"accent\">Refinance</span> Calculator",
+  "sub": "Compare your current loan with a new one and see whether switching could be worth it after costs.",
+  "keywords": [
+    "refinance calculator",
+    "home loan refinance calculator",
+    "mortgage refinance calculator",
+    "refinance savings calculator"
+  ],
+  "breadcrumb_name": "Refinance Calculator",
+  "intro": "Switching lenders can lower your repayments, though the new loan has costs and the saving needs to cover them. Enter your current loan and the new offer to see the estimated saving and break-even point.",
+  "calculator": {
+    "id": "refinance",
+    "preset": {}
+  },
+  "sections": [
+    {
+      "h2": "What the calculator compares",
+      "paras": [
+        "It compares the repayment on your current loan with the repayment on the new loan for the same balance. It then adds the switching costs you enter, less any cashback, to estimate how many months of savings are needed to recover them.",
+        "The new term starts at the time remaining on your current loan. If you choose a longer term, the repayment may fall while the total interest rises, and the calculator flags this. The result is an estimate based on the figures you enter. Lenders calculate interest and repayments in slightly different ways, and fees, rate changes and loan features can change the outcome. Use it to compare options, then check the detail with your lender or a broker."
+      ],
+      "callout": [
+        "Count every cost.",
+        "Switching costs can include a discharge fee from your current lender, an application fee, valuation or settlement fees and any break cost on a fixed rate loan."
+      ]
+    },
+    {
+      "h2": "Beyond the rate",
+      "paras": [
+        "A lower rate is one part of the picture. Features such as an offset account, redraw, extra repayment rules and ongoing fees also matter. Cashback offers often come with conditions, such as staying with the lender for a set period. Features such as an offset can be compared with the <a href=\"/offset-account-calculator\">offset account calculator</a>."
+      ]
+    },
+    {
+      "h2": "When it may be worth looking",
+      "paras": [
+        "Many borrowers look at refinancing when a fixed rate ends, when their circumstances change or when they want to release equity. A broker may be able to compare lenders and check whether switching suits you."
+      ]
+    }
+  ],
+  "link": {
+    "heading": "Want a review of your current loan?",
+    "text": "See what a loan review covers and what could be worth checking before you switch.",
+    "href": "/refinance",
+    "label": "Learn about refinancing"
+  },
+  "faqs": [
+    {
+      "q": "How do I know if refinancing is worth it?",
+      "a": [
+        "Compare the monthly saving with the costs of switching. If the saving recovers the costs in a short time and the new loan suits your needs, switching may be worth considering. The calculator shows the break-even point."
+      ]
+    },
+    {
+      "q": "What does it cost to refinance?",
+      "a": [
+        "Costs vary by lender and loan. Common ones include a discharge fee, an application or settlement fee and, for fixed rate loans, a break cost. Ask each lender for a full list."
+      ]
+    },
+    {
+      "q": "Does refinancing affect my credit file?",
+      "a": [
+        "A loan application usually leads to a credit enquiry, which is recorded on your credit file. Several applications in a short time may be noted by lenders."
+      ]
+    },
+    {
+      "q": "Can I borrow more when I refinance?",
+      "a": [
+        "Some borrowers refinance to access equity for renovations or other purposes. Lenders assess this against your income, expenses and the property value. A broker can talk through the options."
+      ]
+    }
+  ],
+  "sidebar": {
+    "cta": "Tell us about your current loan and we may be able to compare lenders for you.",
+    "facts": [
+      "Monthly saving and break-even point",
+      "Includes switching costs and cashback",
+      "Flags longer-term trade-offs",
+      "Estimates only, not a quote"
+    ]
+  },
+  "closing_h2": "Talk to a Broker About Refinancing",
+  "wa_topic": "refinancing my home loan",
+  "published_label": "December 2026",
+  "published_iso": "2026-12-12",
+  "read_time": "3 min read",
+  "location": "Australia",
+  "page_type": "calculator",
+  "article_section": "Calculators",
+  "breadcrumb_mid": []
+}
