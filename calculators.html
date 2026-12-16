@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="page-type" content="calculator">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mortgage Calculators Australia | Free Loan Tools | DFS</title>
+  <meta name="description" content="Seven free mortgage calculators for repayments, offset accounts, extra repayments, refinancing, interest only and a deposit goal. Estimates only.">
+  <meta property="og:title" content="Mortgage Calculators Australia | Free Loan Tools | DFS">
+  <meta property="og:description" content="Seven free mortgage calculators for repayments, offset accounts, extra repayments, refinancing, interest only and a deposit goal. Estimates only.">
+  <meta property="og:url" content="https://digitalfinancesolutions.com.au/calculators">
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Mortgage Calculators",
+      "description": "Seven free mortgage calculators for repayments, offset accounts, extra repayments, refinancing, interest only and a deposit goal. Estimates only.",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "author": {
+        "@type": "Organization",
+        "name": "Digital Finance Solutions",
+        "url": "https://digitalfinancesolutions.com.au"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Digital Finance Solutions",
+        "url": "https://digitalfinancesolutions.com.au",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://digitalfinancesolutions.com.au/dfs-logo.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://digitalfinancesolutions.com.au/calculators"
+      },
+      "articleSection": "Calculators",
+      "keywords": [
+        "mortgage calculator",
+        "home loan calculator",
+        "mortgage calculators australia",
+        "loan repayment calculator"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is each mortgage calculator free to use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. They are free to use, with no sign-up. Nothing you enter is saved or sent unless you submit the enquiry form."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How accurate are the results?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each result is an estimate based on the figures you enter. Lenders calculate interest and repayments in slightly different ways, and fees, rate changes and loan features can change the outcome. Use the figures to compare options, then check the detail with your lender or a broker."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are fees and charges included?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The estimates cover interest and principal only. Application fees, package fees, valuation costs, lenders mortgage insurance and government charges such as stamp duty sit outside them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do these tools show how much I can borrow?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. They show what a loan could cost at the figures you choose. How much a lender may lend depends on your income, expenses, debts, deposit, the property and the lender's policy. A broker can help you work through that."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to enter personal details?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. You can use every tool without entering your name, contact details or account information."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://digitalfinancesolutions.com.au/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Calculators",
+          "item": "https://digitalfinancesolutions.com.au/calculators"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+/**
+ * DFS BLOG BASE STYLES — LOCKED TEMPLATE
+ *
+ * STATUS: LOCKED 2026-07-23
+ * RULE: This file defines ALL allowed styles. NO custom CSS files allowed.
+ * RULE: NO color customization. NO padding variations. NO font changes.
+ *
+ * DO NOT MODIFY. Copy this entire file into every blog <style> tag.
+ */
+
+:root {
+  /* BACKGROUND COLORS — USE ONLY THESE */
+  --white:       #ffffff;      /* Page background */
+  --off-white:   #f5f7fa;      /* Light sections, tip cards */
+  --light-grey:  #eef1f6;      /* Alternate light sections */
+  --border:      #dde3ed;      /* Borders only */
+
+  /* PRIMARY BRAND COLORS */
+  --navy:        #0d1b2e;      /* Hero bg, headings, dark text */
+  --blue:        #0052cc;      /* Primary buttons, CTA cards */
+  --blue-dark:   #003d99;      /* Button hover state */
+  --blue-light:  #e8f0ff;      /* Intro box background ONLY */
+
+  /* ACCENT COLORS */
+  --teal:        #00a896;      /* Icon strokes, callout borders, highlights */
+  --teal-light:  #e6f7f5;      /* Callout backgrounds, pros cards */
+  --amber:       #f59e0b;      /* Warning box borders */
+  --amber-light: #fffbeb;      /* Warning box backgrounds */
+
+  /* TEXT COLORS */
+  --text-dark:   #0d1b2e;      /* Body text, headings */
+  --text-mid:    #3d4f6b;      /* Secondary text */
+  --text-light:  #6b7c99;      /* Tertiary text, labels */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: var(--white);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+/* ========== TYPOGRAPHY (LOCKED) ========== */
+
+h1 {
+  font-size: clamp(28px, 4vw, 46px);
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--text-dark);
+  margin-bottom: 16px;
+}
+
+h1 .accent {
+  color: var(--teal);
+}
+
+h2 {
+  font-size: clamp(20px, 2.5vw, 26px);
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--text-dark);
+  margin-top: 32px;
+  margin-bottom: 16px;
+}
+
+h3 {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--text-dark);
+  margin-top: 24px;
+  margin-bottom: 12px;
+}
+
+body {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--text-dark);
+}
+
+p {
+  margin-bottom: 16px;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+small {
+  font-size: 14px;
+  color: var(--text-light);
+}
+
+/* ========== HERO SECTION ========== */
+
+.blog-hero {
+  background: linear-gradient(135deg, var(--navy) 0%, #0f2138 100%);
+  padding: clamp(56px, 10vw, 80px) clamp(20px, 5vw, 40px);
+  color: var(--white);
+  position: relative;
+}
+
+.blog-hero-inner {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.blog-category {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 16px;
+}
+
+.blog-category-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background-color: var(--teal);
+  border-radius: 50%;
+}
+
+.blog-hero h1 {
+  color: var(--white);
+  margin-bottom: 12px;
+}
+
+.blog-hero-sub {
+  font-size: 18px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 32px;
+  max-width: 600px;
+}
+
+.blog-meta {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.blog-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.blog-meta-item svg {
+  width: 15px;
+  height: 15px;
+  stroke: rgba(255, 255, 255, 0.4);
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+
+/* ========== MAIN ARTICLE + SIDEBAR GRID ========== */
+
+.blog-body {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: clamp(40px, 8vw, 80px) clamp(20px, 5vw, 40px);
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 56px;
+}
+
+.blog-article {
+  min-width: 0;
+}
+
+.sidebar {
+  position: sticky;
+  top: 40px;
+  height: fit-content;
+}
+
+/* ========== INTRO BOX (LOCKED) ========== */
+
+.intro-box {
+  background: var(--blue-light);
+  border-left: 4px solid var(--blue);
+  padding: 22px 26px;
+  border-radius: 0 10px 10px 0;
+  margin-bottom: 32px;
+}
+
+.intro-box p {
+  margin-bottom: 0;
+  color: var(--text-dark);
+  line-height: 1.7;
+}
+
+.intro-box strong {
+  color: var(--blue);
+}
+
+/* ========== CALLOUT BOXES (LOCKED) ========== */
+
+.callout {
+  background: var(--teal-light);
+  border-left: 4px solid var(--teal);
+  padding: 16px 20px;
+  border-radius: 0 10px 10px 0;
+  margin: 24px 0;
+}
+
+.callout p {
+  margin-bottom: 0;
+  color: var(--text-dark);
+}
+
+.callout strong {
+  color: var(--teal);
+}
+
+/* ========== WARNING/AMBER BOXES (LOCKED) ========== */
+
+.warning {
+  background: var(--amber-light);
+  border-left: 4px solid var(--amber);
+  padding: 16px 20px;
+  border-radius: 0 10px 10px 0;
+  margin: 24px 0;
+}
+
+.warning p {
+  margin-bottom: 0;
+  color: var(--text-dark);
+}
+
+.warning strong {
+  color: var(--amber);
+}
+
+/* ========== TIP/INFO CARDS (LOCKED) ========== */
+
+.tip-card {
+  background: var(--off-white);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  margin: 24px 0;
+}
+
+.tip-card p {
+  margin-bottom: 0;
+  color: var(--text-mid);
+}
+
+.tip-card strong {
+  color: var(--text-dark);
+}
+
+/* ========== CHECKLIST ITEMS ========== */
+
+.checklist {
+  list-style: none;
+  margin: 20px 0;
+  padding: 0;
+}
+
+.checklist li {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding: 0;
+  align-items: flex-start;
+}
+
+.checklist li::before {
+  content: "✓";
+  color: var(--teal);
+  font-weight: 700;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+/* ========== PROS/CONS BOXES (LOCKED) ========== */
+
+.pros-cons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin: 32px 0;
+}
+
+.pros-box,
+.cons-box {
+  border-left: 4px solid;
+  padding: 16px 20px;
+  border-radius: 0 10px 10px 0;
+}
+
+.pros-box {
+  background: var(--teal-light);
+  border-left-color: var(--teal);
+}
+
+.cons-box {
+  background: var(--amber-light);
+  border-left-color: var(--amber);
+}
+
+.pros-box h4,
+.cons-box h4 {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.pros-box p,
+.cons-box p {
+  font-size: 14px;
+  margin-bottom: 0;
+  color: var(--text-dark);
+}
+
+/* ========== INTERNAL LINK BLOCK (LOCKED — REQUIRED) ========== */
+
+.internal-link-block {
+  background: var(--light-grey);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  padding: 32px 24px;
+  margin: 56px 0;
+  text-align: center;
+}
+
+.internal-link-block h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: var(--text-dark);
+}
+
+.internal-link-block p {
+  margin-bottom: 20px;
+  color: var(--text-mid);
+  font-size: 15px;
+}
+
+.internal-link-block a {
+  display: inline-block;
+  background: var(--blue);
+  color: var(--white);
+  padding: 14px 32px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.internal-link-block a:hover {
+  background: var(--blue-dark);
+  transform: translateY(-1px);
+}
+
+/* ========== FAQ ACCORDION (LOCKED ANIMATION) ========== */
+
+.faq-section {
+  margin: 56px 0;
+}
+
+.faq-item {
+  border-bottom: 1.5px solid var(--border);
+  padding: 20px 0;
+}
+
+.faq-item:first-child {
+  padding-top: 0;
+}
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  background: none;
+  border: none;
+  width: 100%;
+  text-align: left;
+  padding: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-dark);
+  font-family: inherit;
+  transition: color 0.2s;
+}
+
+.faq-question:hover {
+  color: var(--blue);
+}
+
+.faq-toggle {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--teal);
+  transition: transform 0.25s ease;
+  flex-shrink: 0;
+  margin-left: 16px;
+}
+
+.faq-item.open .faq-toggle {
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition: max-height 0.25s ease, opacity 0.25s ease;
+  margin-top: 16px;
+}
+
+.faq-item.open .faq-answer {
+  max-height: 400px;
+  opacity: 1;
+}
+
+.faq-answer p {
+  color: var(--text-mid);
+  margin-bottom: 12px;
+}
+
+.faq-answer p:last-child {
+  margin-bottom: 0;
+}
+
+/* ========== SIDEBAR CTA CARD (LOCKED) ========== */
+
+.sidebar-cta {
+  background: var(--blue);
+  color: var(--white);
+  padding: 24px;
+  border-radius: 12px;
+  margin-bottom: 32px;
+}
+
+.sidebar-cta h3 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 16px;
+  color: var(--white);
+}
+
+.sidebar-cta p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.sidebar-cta button {
+  width: 100%;
+  padding: 14px 32px;
+  background: var(--white);
+  color: var(--blue);
+  border: none;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  font-family: inherit;
+}
+
+.sidebar-cta button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 82, 204, 0.25);
+}
+
+/* ========== SIDEBAR QUICK FACTS (LOCKED) ========== */
+
+.sidebar-facts {
+  background: var(--off-white);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.sidebar-facts h4 {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: var(--text-dark);
+}
+
+.sidebar-facts ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar-facts li {
+  font-size: 14px;
+  color: var(--text-mid);
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.sidebar-facts li:last-child {
+  border-bottom: none;
+}
+
+/* ========== CONTACT FORM SECTION ========== */
+
+.form-section {
+  background: var(--off-white);
+  padding: clamp(40px, 8vw, 80px) clamp(20px, 5vw, 40px);
+  margin: 56px auto 0;
+  max-width: 100%;
+}
+
+.form-section-inner {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.form-section h2 {
+  text-align: center;
+  margin-top: 0;
+}
+
+.dfs-field {
+  margin-bottom: 20px;
+}
+
+.dfs-field label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+.dfs-field input,
+.dfs-field textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1.5px solid var(--border);
+  border-radius: 6px;
+  font-size: 15px;
+  font-family: inherit;
+  color: var(--text-dark);
+  background: var(--white);
+  transition: border-color 0.2s;
+}
+
+.dfs-field input:focus,
+.dfs-field textarea:focus {
+  outline: none;
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(0, 82, 204, 0.1);
+}
+
+.dfs-field textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.dfs-field input::placeholder,
+.dfs-field textarea::placeholder {
+  color: var(--text-light);
+}
+
+.dfs-form-submit {
+  width: 100%;
+  padding: 14px 32px;
+  background: var(--blue);
+  color: var(--white);
+  border: none;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+  font-family: inherit;
+  margin-top: 24px;
+}
+
+.dfs-form-submit:hover {
+  background: var(--blue-dark);
+  transform: translateY(-1px);
+}
+
+.dfs-form-note {
+  font-size: 12px;
+  color: var(--text-light);
+  text-align: center;
+  margin-top: 16px;
+  line-height: 1.6;
+}
+
+/* ========== CLOSING CTA BAND (LOCKED) ========== */
+
+.closing-cta {
+  background: var(--blue);
+  color: var(--white);
+  padding: clamp(56px, 10vw, 80px) clamp(20px, 5vw, 40px);
+  text-align: center;
+}
+
+.closing-cta-inner {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.closing-cta-eyebrow {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 12px;
+}
+
+.closing-cta h2 {
+  color: var(--white);
+  margin: 0 0 24px 0;
+  font-size: clamp(24px, 3.5vw, 36px);
+}
+
+.closing-cta-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.btn-white-solid {
+  background: var(--white);
+  color: var(--blue);
+  border: none;
+  padding: 14px 32px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  transition: transform 0.2s, box-shadow 0.2s;
+  font-family: inherit;
+}
+
+.btn-white-solid:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.btn-whatsapp {
+  background: #25d366;
+  color: var(--white);
+  border: none;
+  padding: 14px 32px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  font-family: inherit;
+}
+
+.btn-whatsapp:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(37, 211, 102, 0.35);
+}
+
+/* ========== MOBILE RESPONSIVE (LOCKED BREAKPOINTS ONLY) ========== */
+
+/* BREAKPOINT 1: 960px and below */
+@media (max-width: 960px) {
+  .blog-body {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .sidebar {
+    position: static;
+    order: -1;
+    width: 100%;
+  }
+
+  .sidebar-cta {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+  }
+
+  .sidebar-cta h3 {
+    flex: 1;
+    margin: 0;
+  }
+
+  .sidebar-cta p {
+    display: none;
+  }
+
+  .sidebar-cta button {
+    width: auto;
+    white-space: nowrap;
+  }
+
+  .pros-cons {
+    grid-template-columns: 1fr;
+  }
+
+  .blog-meta {
+    flex-wrap: wrap;
+  }
+}
+
+/* BREAKPOINT 2: 600px and below */
+@media (max-width: 600px) {
+  .blog-hero {
+    padding: 48px 20px 40px;
+  }
+
+  .blog-hero h1 {
+    font-size: 24px;
+  }
+
+  .blog-hero-sub {
+    font-size: 15px;
+  }
+
+  .blog-meta {
+    gap: 16px;
+  }
+
+  .blog-meta-item {
+    font-size: 13px;
+  }
+
+  .blog-body {
+    padding: 40px 20px;
+    gap: 32px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  .form-section {
+    padding: 40px 20px;
+  }
+
+  .closing-cta {
+    padding: 56px 20px;
+  }
+
+  .closing-cta-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn-white-solid,
+  .btn-whatsapp {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .sidebar-cta {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .sidebar-cta button {
+    width: 100%;
+  }
+}
+
+  </style>
+  <style>
+.closing-cta-call{color:rgba(255,255,255,0.85);font-size:15px;font-weight:600;text-decoration:underline;align-self:center}
+@media (max-width:600px){.closing-cta-call{display:block;margin-top:12px}}
+  </style>
+  <style>
+/* Calculator page layout: compact hero, the tool first, written content after.
+   Same locked palette, radii and 960/600 breakpoints as the rest of the template. */
+.calc-hero { padding: clamp(28px, 5vw, 44px) clamp(20px, 5vw, 40px); }
+.calc-hero .blog-hero-inner { max-width: 1120px; }
+.calc-hero h1 { margin-bottom: 8px; }
+.calc-hero .blog-hero-sub { margin-bottom: 0; max-width: 720px; }
+.calc-tool { background: var(--off-white); border-bottom: 1px solid var(--border); padding: clamp(20px, 4vw, 32px) 0; }
+.calc-tool-inner { max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 40px); box-sizing: border-box; }
+.calc-tool .dfs-calc { margin: 0; }
+.calc-page .blog-body { padding-top: clamp(28px, 5vw, 48px); }
+@media (max-width: 600px) {
+  .calc-hero { padding: 28px 20px 24px; }
+  .calc-tool { padding: 16px 0 20px; }
+}
+
+  </style>
+  <style>
+/* Related and hub calculator cards. Inline, no dependency on calc.css (hub has no widget). */
+.rel-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 22px 0 6px; }
+.rel-card { display: block; border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; background: var(--white); text-decoration: none; }
+.rel-card:hover { border-color: var(--blue); box-shadow: 0 6px 18px rgba(13, 27, 46, 0.08); }
+.rel-card-name { display: block; font-family: 'Manrope', sans-serif; font-size: 16px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+.rel-card-desc { display: block; font-size: 14px; line-height: 1.5; color: var(--text-mid); }
+/* A single leftover card (7 cards in a 3 column grid) spans the row instead of leaving gaps. */
+.rel-cards > a:last-child:nth-child(3n+1) { grid-column: 1 / -1; display: flex; align-items: baseline; gap: 16px; }
+.rel-cards > a:last-child:nth-child(3n+1) .rel-card-name { margin-bottom: 0; }
+@media (max-width: 960px) { .rel-cards { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) {
+  .rel-cards { grid-template-columns: 1fr; }
+  .rel-cards > a:last-child:nth-child(3n+1) { display: block; }
+  .rel-cards > a:last-child:nth-child(3n+1) .rel-card-name { margin-bottom: 6px; }
+}
+
+  </style>
+
+  <script src="https://corryc.github.io/dfs-assets/dfs-nav-loader.js"></script>
+  <link rel="canonical" href="https://digitalfinancesolutions.com.au/calculators">
+</head>
+<body class="calc-page">
+
+<!-- NAV INJECTED BY LOADER -->
+
+<section class="blog-hero calc-hero">
+  <div class="blog-hero-inner">
+    <h1>Mortgage <span class="accent">Calculators</span></h1>
+    <p class="blog-hero-sub">Pick a mortgage calculator for the numbers that come up when you compare a home loan. Enter your own figures and see an estimate.</p>
+  </div>
+</section>
+
+<section class="blog-body">
+  <article class="blog-article">
+    <div class="intro-box">
+      <p>Each one runs in your browser and works from the figures you enter. Nothing you type is saved or sent unless you submit the enquiry form yourself. Results are estimates, not a quote.</p>
+    </div>
+
+    <h2>Which mortgage calculator should you start with?</h2>
+    <p>Start with the question you are trying to answer. If you want a feel for the repayment, the mortgage repayment calculator is the usual first stop, and the $1 million page comes pre-set for a larger loan. If you have savings sitting around, the offset account and extra repayments calculators show two ways that money could reduce interest, with different trade-offs on access.</p>
+    <p>Thinking about switching lenders? The refinance calculator compares your current loan with a new offer and shows the break-even point. The interest only calculator shows the repayment jump when that period ends, and the deposit calculator works on the savings goal before any of the rest.</p>
+
+    <h2>Choose a calculator</h2>
+    <div class="rel-cards">
+      <a class="rel-card" href="/mortgage-repayment-calculator">
+        <span class="rel-card-name">Mortgage Repayment Calculator</span>
+        <span class="rel-card-desc">Estimate repayments on any loan amount, with a rate rise check built in.</span>
+      </a>
+      <a class="rel-card" href="/mortgage-repayments-on-1-million">
+        <span class="rel-card-name">Repayments on a $1 Million Loan</span>
+        <span class="rel-card-desc">Already set to a $1,000,000 loan.</span>
+      </a>
+      <a class="rel-card" href="/offset-account-calculator">
+        <span class="rel-card-name">Offset Account Calculator</span>
+        <span class="rel-card-desc">Estimate the interest an offset balance could save and the time it could take off the loan.</span>
+      </a>
+      <a class="rel-card" href="/extra-repayments-calculator">
+        <span class="rel-card-name">Extra Repayments Calculator</span>
+        <span class="rel-card-desc">See how a regular extra amount or a lump sum could change the loan end date.</span>
+      </a>
+      <a class="rel-card" href="/refinance-calculator">
+        <span class="rel-card-name">Refinance Calculator</span>
+        <span class="rel-card-desc">Compare your current loan with a new offer and see the break-even point.</span>
+      </a>
+      <a class="rel-card" href="/interest-only-calculator">
+        <span class="rel-card-name">Interest Only Calculator</span>
+        <span class="rel-card-desc">Compare interest only and principal and interest repayments side by side.</span>
+      </a>
+      <a class="rel-card" href="/deposit-calculator">
+        <span class="rel-card-name">Home Deposit Calculator</span>
+        <span class="rel-card-desc">Work out the time to reach a deposit, or the amount to save each month.</span>
+      </a>
+    </div>
+
+    <div class="internal-link-block">
+      <h3>Not sure which numbers matter?</h3>
+      <p>A broker may be able to talk through your situation and what to check before you decide.</p>
+      <a href="/contact-us">Talk to a broker</a>
+    </div>
+
+    <div class="faq-section">
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>Is each mortgage calculator free to use?</span>
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes. They are free to use, with no sign-up. Nothing you enter is saved or sent unless you submit the enquiry form.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>How accurate are the results?</span>
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Each result is an estimate based on the figures you enter. Lenders calculate interest and repayments in slightly different ways, and fees, rate changes and loan features can change the outcome. Use the figures to compare options, then check the detail with your lender or a broker.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>Are fees and charges included?</span>
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>No. The estimates cover interest and principal only. Application fees, package fees, valuation costs, lenders mortgage insurance and government charges such as stamp duty sit outside them.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>Do these tools show how much I can borrow?</span>
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>No. They show what a loan could cost at the figures you choose. How much a lender may lend depends on your income, expenses, debts, deposit, the property and the lender's policy. A broker can help you work through that.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>Do I need to enter personal details?</span>
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>No. You can use every tool without entering your name, contact details or account information.</p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <aside class="sidebar">
+    <div class="sidebar-facts">
+      <h4>Quick Facts</h4>
+      <ul>
+        <li>Seven tools, no sign-up</li>
+        <li>Runs on your own figures</li>
+        <li>Estimates only, not a quote</li>
+        <li>Nothing you enter is saved or sent unless you submit the form</li>
+      </ul>
+    </div>
+  </aside>
+</section>
+
+<!-- ===== CONTACT FORM SECTION (LOCKED) ===== -->
+<section class="form-section">
+  <div class="form-section-inner">
+    <h2>Send Your Details</h2>
+    <p>We'll get back to you within 24 hours with tailored solutions.</p>
+
+    <form name="calculators-enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you">
+      <input type="hidden" name="form-name" value="calculators-enquiry">
+      <p style="display:none"><label><input name="bot-field"></label></p>
+
+      <div class="dfs-field">
+        <label>Full name *</label>
+        <input type="text" name="full_name" required>
+      </div>
+
+      <div class="dfs-field">
+        <label>Email *</label>
+        <input type="email" name="email" required>
+      </div>
+
+      <div class="dfs-field">
+        <label>Phone *</label>
+        <input type="tel" name="phone" required>
+      </div>
+
+      <div class="dfs-field">
+        <label>Loan type</label>
+        <input type="text" name="loan_type">
+      </div>
+
+      <div class="dfs-field">
+        <label>Approximate amount</label>
+        <input type="text" name="loan_amount">
+      </div>
+
+      <div class="dfs-field">
+        <label>Additional questions</label>
+        <input type="text" name="notes">
+      </div>
+
+      <button type="submit" class="dfs-form-submit">Send Enquiry</button>
+
+      <p class="dfs-form-note">
+        We respond within 24 hours. No obligation.<br>
+        Credit Representative Number 532405 of Beagle Pty Ltd (Australian Credit Licence No. 391237)
+      </p>
+      <p class="dfs-form-note">
+        The information on this page is general in nature and does not constitute financial or credit advice.
+      </p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== CLOSING CTA BAND (LOCKED) ===== -->
+<section class="closing-cta">
+  <div class="closing-cta-inner">
+    <div class="closing-cta-eyebrow">Ready to Move Forward</div>
+    <h2>Have a Chat With a Broker About Your Loan</h2>
+    <div class="closing-cta-buttons"><button class="btn-white-solid" onclick="document.querySelector('.form-section').scrollIntoView({behavior: 'smooth'})">Book a call</button><a class="closing-cta-call" href="tel:+61419891983">or call 0419 891 983</a></div>
+  </div>
+</section>
+
+<!-- FOOTER INJECTED BY LOADER -->
+<script src="https://corryc.github.io/dfs-assets/dfs-footer-loader.js"></script>
+
+<!-- FAQ ACCORDION FUNCTIONALITY -->
+<script>
+document.querySelectorAll('.faq-question').forEach(button => {
+  button.addEventListener('click', function() {
+    const item = this.closest('.faq-item');
+    item.classList.toggle('open');
+  });
+});
+</script>
+
+</body>
+</html>
