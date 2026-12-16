@@ -34,9 +34,17 @@ https://www.digitalfinancesolutions.com.au/*  https://digitalfinancesolutions.co
 # Any other old /blog/<slug> URL: same slug at root (added 2026-11-13). Must stay BELOW the specific /blog/ rules.
 /blog/:slug                                                      /:slug                                           301
 
+# ========== DOCTORS GUIDE SLUG MOVE (2026-12-16) ==========
+# New canonical URL targets the confirmed primary keyword "home loans for doctors".
+/no-lmi-home-loan-doctors-melbourne            /home-loans-for-doctors   301!
+/no-lmi-home-loan-doctors-melbourne.html       /home-loans-for-doctors   301!
+# Existing live duplicate page with the same intent, not in sitemap and not ranking: retire to the new URL.
+/home-loans-doctors                            /home-loans-for-doctors   301!
+/home-loans-doctors.html                       /home-loans-for-doctors   301!
+
 # ========== DEAD URLS STILL SHOWING IN GOOGLE (added 2026-11-13) ==========
 /home-loan-health-check                                          /what-happens-home-loan-health-check             301!
-/can-doctors-get-home-loan-no-lmi                                /no-lmi-home-loan-doctors-melbourne              301!
+/can-doctors-get-home-loan-no-lmi                                /home-loans-for-doctors                          301!
 /posts/landing-pages/live/home-loan-health-check                 /what-happens-home-loan-health-check             301!
 /posts/landing-pages/live/:slug                                  /:slug                                           301
 
@@ -46,7 +54,7 @@ https://www.digitalfinancesolutions.com.au/*  https://digitalfinancesolutions.co
 /posts/landing-pages/2026-06-27-mortgage-broker-ringwood                  /mortgage-broker-ringwood                  301!
 /posts/landing-pages/2026-06-27-mortgage-broker-vs-bank-ringwood          /mortgage-broker-vs-bank-ringwood          301!
 /posts/landing-pages/2026-06-27-mortgage-broker-wantirna                  /mortgage-broker-wantirna                  301!
-/posts/landing-pages/2026-06-27-no-lmi-home-loan-doctors-melbourne        /no-lmi-home-loan-doctors-melbourne        301!
+/posts/landing-pages/2026-06-27-no-lmi-home-loan-doctors-melbourne        /home-loans-for-doctors                    301!
 /posts/landing-pages/2026-06-27-self-employed-home-loan-eastern-suburbs   /self-employed-home-loan-eastern-suburbs   301!
 /posts/landing-pages/2026-06-27-self-employed-under-2-years-home-loan     /self-employed-under-2-years-home-loan     301!
 
