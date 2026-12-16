@@ -39,9 +39,10 @@ def build_schema(c):
          "mainEntityOfPage": {"@type": "WebPage", "@id": url},
          "articleSection": c.get("article_section", "Guides"),
          "keywords": ", ".join(c.get("keywords", []))},
-        {"@type": "FAQPage", "mainEntity": faqs},
         {"@type": "BreadcrumbList", "itemListElement": crumbs},
     ]
+    if faqs:
+        graph.insert(1, {"@type": "FAQPage", "mainEntity": faqs})
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=2)
 
 
