@@ -66,7 +66,7 @@ def live_header(active=""):
           <a href="/debt-consolidation">Debt consolidation<small>One loan, simpler repayments</small></a>
         </div>
       </div>
-      {a("/calculators","Calculators")}{a("/blog","Guides")}{a("/suburbs","Suburbs")}{a("/about-us","About")}
+      {a("/calculators","Calculators")}{a("/guides","Guides")}{a("/suburbs","Suburbs")}{a("/about-us","About")}
     </nav>
     <div class="hdr-right">
       <button class="menu" aria-label="Open menu" aria-expanded="false" aria-controls="mm"><span></span><span></span><span></span></button>
@@ -80,7 +80,7 @@ def live_header(active=""):
     <a class="mm-sub" href="/self-employed-home-loan-eastern-suburbs">Self-employed and tradies</a>
     <a class="mm-sub" href="/home-loans-for-doctors">Doctors and medical</a>
     <a class="mm-sub" href="/debt-consolidation">Debt consolidation</a>
-    <a href="/calculators">Calculators</a><a href="/blog">Guides</a><a href="/suburbs">Suburbs</a><a href="/about-us">About</a>
+    <a href="/calculators">Calculators</a><a href="/guides">Guides</a><a href="/suburbs">Suburbs</a><a href="/about-us">About</a>
   </nav>
 </div>"""
 

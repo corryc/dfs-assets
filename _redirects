@@ -5,6 +5,10 @@
 # ========== CANONICAL REDIRECT: www → non-www ==========
 https://www.digitalfinancesolutions.com.au/*  https://digitalfinancesolutions.com.au/:splat  301!
 
+# ========== GUIDES HUB URL (2026-12-16): /blog -> /guides ==========
+/blog                                                            /guides                                          301!
+/blog.html                                                       /guides                                          301!
+
 # ========== EXISTING BLOGS — Clean Root-Level Slugs ==========
 
 /posts/blog/live/buying-house-ringwood-2026                      /buying-house-ringwood-2026                      200
