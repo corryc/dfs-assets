@@ -941,6 +941,20 @@ footer strong{color:var(--tx)}
 })();
 
   </script>
+<style>
+.has-menu{position:relative}
+.nav-btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 16px;border-radius:100px;font:inherit;font-size:14px;font-weight:600;color:var(--txm,#3d4f6b);background:none;border:0;cursor:pointer}
+.nav-btn[aria-expanded="true"]{background:var(--blue-l,#e8f0ff);color:var(--blue,#0052cc)}
+.dd{display:none;position:absolute;top:calc(100% + 8px);left:0;min-width:440px;background:#fff;border:1px solid var(--border,#dde3ed);border-radius:12px;padding:10px;box-shadow:0 14px 36px rgba(13,27,46,.12);z-index:30;grid-template-columns:1fr 1fr;gap:2px}
+.dd:not([hidden]){display:grid}
+.dd a{display:grid;gap:2px;padding:12px 14px;border-radius:10px;font-size:14px;font-weight:700;color:var(--navy,#0d1b2e);min-height:44px}
+.dd a small{display:block;font-size:12px;font-weight:600;color:var(--txl,#5b6b86)}
+.dd a:hover{background:var(--blue-l,#e8f0ff)}
+.dd .dd-label{grid-column:1 / -1;padding:6px 14px 2px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--txl,#5b6b86)}
+.mm-label{padding:12px 16px 2px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--txl,#5b6b86)}
+.mm .mm-sub{padding:12px 16px 12px 28px;font-weight:600;font-size:15px;color:var(--txm,#3d4f6b)}
+@media(max-width:960px){.dd{min-width:300px;grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -1099,7 +1113,17 @@ footer strong{color:var(--tx)}
   <p>Credit Representative Number 532405 of Beagle Pty Ltd (Australian Credit Licence No. 391237)</p>
   <p>The information on this page is general in nature and does not constitute financial or credit advice.</p>
 </div></footer>
-<script>(function(){var b=document.querySelector(".menu"),m=document.getElementById("mm");function setOpen(o){if(o){m.removeAttribute("hidden")}else{m.setAttribute("hidden","")}b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"Close menu":"Open menu");}b.addEventListener("click",function(){setOpen(m.hasAttribute("hidden"))});m.addEventListener("click",function(e){if(e.target.tagName==="A"){setOpen(false)}});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!m.hasAttribute("hidden")){setOpen(false);b.focus()}});})();</script>
+<script>(function(){
+  var b=document.querySelector(".menu"),m=document.getElementById("mm");
+  function setOpen(o){if(o){m.removeAttribute("hidden")}else{m.setAttribute("hidden","")}b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"Close menu":"Open menu");}
+  b.addEventListener("click",function(){setOpen(m.hasAttribute("hidden"))});
+  m.addEventListener("click",function(e){if(e.target.tagName==="A"){setOpen(false)}});
+  var dbtn=document.querySelector(".nav-btn"),dd=document.getElementById("loans-menu");
+  function setDd(o){if(o){dd.removeAttribute("hidden")}else{dd.setAttribute("hidden","")}dbtn.setAttribute("aria-expanded",o);}
+  dbtn.addEventListener("click",function(e){e.stopPropagation();setDd(dd.hasAttribute("hidden"))});
+  document.addEventListener("click",function(e){if(!dd.hasAttribute("hidden")&&!e.target.closest(".has-menu")){setDd(false)}});
+  document.addEventListener("keydown",function(e){if(e.key!=="Escape")return;if(!dd.hasAttribute("hidden")){setDd(false);dbtn.focus();}else if(!m.hasAttribute("hidden")){setOpen(false);b.focus();}});
+})();</script>
 <script>(function(){document.querySelectorAll('.faq-question').forEach(function(b){b.setAttribute('aria-expanded','false');b.addEventListener('click',function(){var it=this.closest('.faq-item');var o=it.classList.toggle('open');this.setAttribute('aria-expanded',o?'true':'false');});});})();</script>
 <script>document.addEventListener('submit',function(e){e.preventDefault();alert('Sandbox preview: the enquiry form is switched off. On the live site this sends to DFS.');},true);</script>
 </body>
