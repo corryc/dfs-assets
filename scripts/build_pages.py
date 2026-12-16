@@ -59,7 +59,6 @@ def build_schema(c, url):
     org = {"@type": "Organization", "name": "Digital Finance Solutions", "url": SITE}
     graph = [
         {"@type": "Article", "headline": c["headline"], "description": c["meta"],
-         "datePublished": c["published_iso"], "dateModified": c["published_iso"],
          "author": org,
          "publisher": dict(org, logo={"@type": "ImageObject", "url": SITE + "/dfs-logo.png"}),
          "mainEntityOfPage": {"@type": "WebPage", "@id": url},
