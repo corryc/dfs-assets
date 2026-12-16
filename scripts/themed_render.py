@@ -178,7 +178,7 @@ def render_live(c):
     <p class="sub">{c["sub"]}</p>
   </section>
   <article class="article">
-{secs}{('    <div class="faq-section">\n      <h2>Frequently Asked Questions</h2>\n' + faqs + '    </div>\n') if faqs else ''}  </article>
+{(''.join(f'    <p class="lead">{p}</p>\n' for p in c.get("lead_paras", [])))}    {secs}{('    <div class="faq-section">\n      <h2>Frequently Asked Questions</h2>\n' + faqs + '    </div>\n') if faqs else ''}  </article>
   {live_band()}
   {live_form(slug)}
 </div>
@@ -241,7 +241,7 @@ def render(c, sandbox=True):
     <p class="sub">{c["sub"]}</p>
   </section>
   <article class="article">
-{secs}{('    <div class="faq-section">\n      <h2>Frequently Asked Questions</h2>\n' + faqs + '    </div>\n') if faqs else ''}  </article>
+{(''.join(f'    <p class="lead">{p}</p>\n' for p in c.get("lead_paras", [])))}    {secs}{('    <div class="faq-section">\n      <h2>Frequently Asked Questions</h2>\n' + faqs + '    </div>\n') if faqs else ''}  </article>
   {band_html()}
   {form_html(slug)}
 </div>

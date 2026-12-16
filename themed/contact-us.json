@@ -1,0 +1,58 @@
+{
+  "slug": "contact-us",
+  "title": "Contact Us | Digital Finance Solutions, Mortgage Broker Melbourne",
+  "meta": "Get in touch with Digital Finance Solutions. Book a free call with our Melbourne mortgage broker, no obligation. Call 0419 891 983 or book online.",
+  "h1": "Let's Talk About Your Home Loan",
+  "badge": "Home Loans",
+  "sub": "Choose what works good for you. We respond to all enquiries within one business day, and usually much sooner.",
+  "breadcrumb_name": "Let's Talk About Your Home Loan",
+  "keywords": [],
+  "lead_paras": [
+    "Tell us a bit about your situation",
+    "We may get back to you within one business day, usually much sooner."
+  ],
+  "sections": [
+    {
+      "h2": "How to Reach Us",
+      "paras": [
+        "<strong>Call Us Direct</strong>",
+        "Speak to a broker directly, <a href=\"#\">0419 891 983</a>",
+        "<strong>Book a Free Call</strong>",
+        "Pick a time that suits you, <a href=\"#enquiry-form\">Book Online</a>",
+        "<strong>Send an Email</strong>",
+        "<a href=\"#\">info@digitalfinancesolutions.com.au</a>",
+        "<strong>Business Hours</strong>",
+        "Servicing Melbourne's eastern suburbs and surrounding areas."
+      ],
+      "bullets": [
+        "Saturday 10:00am, 3:00pm",
+        "Sunday By appointment"
+      ]
+    },
+    {
+      "h2": "What Happens Next",
+      "paras": [
+        "Here's what to expect when you book a free call with us. No obligation, no pressure.",
+        "We'll ask about your goals, income, deposit, and any existing debts, so we come prepared with relevant options.",
+        "We search our panel of lenders to identify products that may suit your circumstances and objectives.",
+        "We walk you through your options in plain English, rates, features, and any trade-offs, so you can make an informed decision.",
+        "If you'd like to proceed, we manage the application from start to settlement, keeping you updated along the way."
+      ],
+      "bullets": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How quickly do you reply to enquiries?",
+      "a": "We respond to all enquiries within one business day, and usually much sooner."
+    },
+    {
+      "q": "Is the first call really free?",
+      "a": "Yes. A first chat is free and there is no obligation to proceed."
+    },
+    {
+      "q": "What information should I have ready?",
+      "a": "Your goals, income, deposit and any existing debts help us come prepared with relevant options."
+    }
+  ]
+}
